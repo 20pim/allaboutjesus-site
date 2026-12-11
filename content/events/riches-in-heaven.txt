@@ -1,0 +1,9 @@
+title: Riches in Heaven
+type: event
+matthew: 6:19-21
+mark:
+luke: 12:32-34
+john:
+talk:
+notes:
+link:

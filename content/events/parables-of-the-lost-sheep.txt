@@ -1,0 +1,11 @@
+title: Parables of the Lost Sheep
+type: parable
+matthew: 18:12-14
+mark:
+luke: 15:1-7
+john:
+talk: https://www.youtube.com/watch?v=1wB9sJOa-go
+talk title: Parable of the Lost Sheep
+notes: coming soon
+old notes file: Notes - Parable of the Lost Sheep.pdf
+link:

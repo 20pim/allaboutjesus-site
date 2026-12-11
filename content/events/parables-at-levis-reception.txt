@@ -1,0 +1,9 @@
+title: Parables at Levi's reception
+type: event
+matthew: 9:10-17
+mark: 2:15-22
+luke: 5:29-39
+john:
+talk:
+notes:
+link:

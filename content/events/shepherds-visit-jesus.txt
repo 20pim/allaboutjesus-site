@@ -1,0 +1,9 @@
+title: Shepherds visit Jesus
+type: event
+matthew:
+mark:
+luke: 2:8-20
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,11 @@
+title: Parable of the widow and the judge
+type: parable
+matthew:
+mark:
+luke: 18:1-8
+john:
+talk: https://www.youtube.com/watch?v=jH1t1P9Jd50
+talk title: Parable of the Widow and the Judge
+notes: coming soon
+old notes file: Notes -The Parable of the Widow and the Judge.pdf
+link:

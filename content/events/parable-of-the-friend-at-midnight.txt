@@ -1,0 +1,11 @@
+title: Parable of the friend at midnight
+type: parable
+matthew:
+mark:
+luke: 11:5-8
+john:
+talk: https://www.youtube.com/watch?v=_cSx4OtMzZk
+talk title: Parable of the Friend at Midnight
+notes: coming soon
+old notes file: Notes - The Parable of the  friend at midnight.pdf
+link:

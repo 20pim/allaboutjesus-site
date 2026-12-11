@@ -1,0 +1,9 @@
+title: The Holy Spirit & Peace (Jesus responds to Judas not Iscariot)
+type: event
+matthew:
+mark:
+luke:
+john: 14:22-31
+talk:
+notes:
+link:

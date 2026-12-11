@@ -1,0 +1,9 @@
+title: 2 Blind men healed near Jericho
+type: healing
+matthew: 20:29-34
+mark: 10:46-52
+luke: 18:35-43
+john:
+talk:
+notes:
+link:

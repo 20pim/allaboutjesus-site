@@ -1,0 +1,11 @@
+title: Jesus heals the daughter of Jairus
+type: healing
+matthew: 9:23-25
+mark: 5:35-43
+luke: 8:49-56
+john:
+talk: https://www.youtube.com/watch?v=q3w4vTsdoOQ
+talk title: Jesus raises Jairus' daughter to life
+notes: coming soon
+old notes file: 77 Notes - Jesus raises Jairus' daughter.pdf
+link:

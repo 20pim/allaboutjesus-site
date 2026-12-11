@@ -1,0 +1,9 @@
+title: Pilate's soldiers crown and mock Jesus
+type: event
+matthew: 27:27-30
+mark: 15:16-20
+luke:
+john: 19:1-17
+talk:
+notes:
+link:

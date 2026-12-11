@@ -1,0 +1,11 @@
+title: Temptation of Jesus
+type: event
+matthew: 4:1-11
+mark: 1:12-13
+luke: 4:1-13
+john:
+talk: https://www.youtube.com/watch?v=zVp1HfNsa3s
+talk title: Jesus is tempted in the wilderness
+notes: coming soon
+old notes file: 81 Notes - Jesus is tempted.pdf
+link:

@@ -1,0 +1,9 @@
+title: Pharisees seek a sign
+type: event
+matthew: 16:1-4
+mark: 8:11-13
+luke:
+john:
+talk:
+notes:
+link:

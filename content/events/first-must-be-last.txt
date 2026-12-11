@@ -1,0 +1,9 @@
+title: First must be last
+type: event
+matthew: 20:25-28
+mark: 10:42-45
+luke:
+john:
+talk:
+notes:
+link:

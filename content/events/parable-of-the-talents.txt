@@ -1,0 +1,9 @@
+title: Parable of the talents
+type: parable
+matthew: 25:14-30
+mark:
+luke:
+john:
+talk:
+notes:
+link:

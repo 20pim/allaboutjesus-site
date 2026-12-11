@@ -1,0 +1,11 @@
+title: Parable of the 10 virgins
+type: parable
+matthew: 25:1-13
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=5yt-BcmAOQo
+talk title: The parable of the foolish virgins
+notes: coming soon
+old notes file: Notes - Parable of the foolish virgin.pdf
+link:

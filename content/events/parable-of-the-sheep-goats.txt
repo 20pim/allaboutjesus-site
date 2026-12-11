@@ -1,0 +1,11 @@
+title: Parable of the Sheep & Goats
+type: parable
+matthew: 25:31-46
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=YiIeLnbZD4c&t=16s
+talk title: Parable of the sheep and goats
+notes: coming soon
+old notes file: Notes-Parable of the Sheep and Goats.pdf
+link:

@@ -1,0 +1,9 @@
+title: Pilate releases Barabbas and delivers Jesus to be crucified
+type: event
+matthew: 27:15-26
+mark: 15:6-15
+luke: 23:13-25
+john: 18:38-40
+talk:
+notes:
+link:

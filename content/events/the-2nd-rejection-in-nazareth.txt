@@ -1,0 +1,9 @@
+title: The 2nd rejection in Nazareth
+type: event
+matthew: 13:54-58
+mark: 6:1-6
+luke:
+john:
+talk:
+notes:
+link:

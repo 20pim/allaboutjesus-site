@@ -1,0 +1,9 @@
+title: Jesus teaches the disciples how to pray
+type: event
+matthew: 6:5-15
+mark:
+luke: 11:1-4
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Samaritans come to Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 4:39-43
+talk:
+notes:
+link:

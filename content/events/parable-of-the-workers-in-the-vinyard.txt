@@ -1,0 +1,9 @@
+title: Parable of the workers in the vinyard
+type: parable
+matthew: 20:1-16
+mark:
+luke:
+john:
+talk:
+notes:
+link:

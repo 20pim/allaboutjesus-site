@@ -1,0 +1,9 @@
+title: Man's hand healed on the Sabbath
+type: healing
+matthew: 12:9-14
+mark: 3:1-6
+luke: 6:6-11
+john:
+talk:
+notes:
+link:

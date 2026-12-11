@@ -1,0 +1,11 @@
+title: Jesus appears to Paul
+type: event
+matthew:
+mark:
+luke: Acts 9:3-20
+john:
+talk: https://www.youtube.com/watch?v=Uy_k8ED-qS0
+talk title: Jesus and Paul (The Road to Damascus)
+notes: coming soon
+old notes file: Notes - Jesus appears to Paul.pdf
+link:

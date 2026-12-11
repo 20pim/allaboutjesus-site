@@ -1,0 +1,9 @@
+title: Parable of the unfaithful servant
+type: parable
+matthew:
+mark:
+luke: 12:41-53
+john:
+talk:
+notes:
+link:

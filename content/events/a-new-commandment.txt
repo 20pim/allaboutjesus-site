@@ -1,0 +1,11 @@
+title: A new commandment
+type: event
+matthew:
+mark:
+luke:
+john: 13:31-35
+talk: https://www.youtube.com/watch?v=fwkyJwwBVwg&feature=youtu.be
+talk title: Jesus says  Love one another as I love you
+notes: coming soon
+old notes file: Notes - Jesus said Love one another as I have loved you.pdf
+link:

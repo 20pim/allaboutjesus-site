@@ -1,0 +1,9 @@
+title: John the Baptist sends 2 disciples to question Jesus & he commends John.
+type: event
+matthew: 11:2-19
+mark:
+luke: 7:18-35
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Warnings about stumbling blocks
+type: event
+matthew: 18:7-11
+mark: 9:43-50
+luke:
+john:
+talk:
+notes:
+link:

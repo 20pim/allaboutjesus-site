@@ -1,0 +1,9 @@
+title: Disciples ask John about Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 3:25-36
+talk:
+notes:
+link:

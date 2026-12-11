@@ -1,0 +1,11 @@
+title: Jesus cures a paralytic
+type: healing
+matthew: 9:2-8
+mark: 2:1-12
+luke: 5:17-26
+john:
+talk: http://www.youtube.com/watch?v=_3H0Qx0YXyU&feature=youtu.be
+talk title: Jesus heals a paralysed man
+notes: coming soon
+old notes file: Notes - Jesus heals the paralytic-1.pdf
+link:

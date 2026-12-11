@@ -1,0 +1,11 @@
+title: Death of John the Baptist
+type: event
+matthew: 14:1-12
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=J-xZecsGWoA
+talk title: Story of John the Baptist
+notes: coming soon
+old notes file: Notes - Death of John The Baptist.pdf
+link:

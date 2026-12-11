@@ -1,0 +1,9 @@
+title: Whoever is not against us is for us
+type: event
+matthew:
+mark: 9:38-42
+luke: 9:49-50
+john:
+talk:
+notes:
+link:

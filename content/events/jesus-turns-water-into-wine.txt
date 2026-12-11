@@ -1,0 +1,11 @@
+title: Jesus turns water into wine
+type: miracle
+matthew:
+mark:
+luke:
+john: 2:1-12
+talk: http://www.youtube.com/watch?v=3FZ4ElzPKFI
+talk title: Jesus turns water into wine
+notes: coming soon
+old notes file: Notes - Jesus turns water into wine.pdf
+link:

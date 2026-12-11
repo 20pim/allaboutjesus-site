@@ -1,0 +1,11 @@
+title: The Beatitudes
+type: event
+matthew: 5:1-11
+mark:
+luke: 6:2-26
+john:
+talk: https://www.youtube.com/watch?v=IYNr5mFNA2k&feature=youtu.be
+talk title: Happy are the Poor in Spirit ( living the Beatitudes )
+notes: coming soon
+old notes file: Notes - Happy are the Poor in Spirit.pdf
+link:

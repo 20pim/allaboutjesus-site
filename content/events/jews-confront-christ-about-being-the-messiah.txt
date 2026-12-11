@@ -1,0 +1,11 @@
+title: Jews confront Christ about being the Messiah
+type: saying
+matthew:
+mark:
+luke:
+john: 10:22-39
+talk: https://www.youtube.com/watch?v=c9AxgPqmZpQ&t=391s
+talk title: Jesus said - My sheep hear my voice
+notes: coming soon
+old notes file: Notes - sheep hear my voice.pdf
+link:

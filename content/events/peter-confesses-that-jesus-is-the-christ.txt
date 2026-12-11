@@ -1,0 +1,11 @@
+title: Peter confesses that Jesus is the Christ
+type: saying
+matthew: 16:13-20
+mark: 8:27-30
+luke:
+john:
+talk: https://youtu.be/iPX7Xb9L-cA
+talk title: Jesus said - I will build my Church
+notes: coming soon
+old notes file: Notes - I will build my Church.pdf
+link:

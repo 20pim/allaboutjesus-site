@@ -1,0 +1,9 @@
+title: Does the Messiah descend from David?
+type: event
+matthew: 22:41-46
+mark: 12:35-37
+luke: 20:41-44
+john:
+talk:
+notes:
+link:

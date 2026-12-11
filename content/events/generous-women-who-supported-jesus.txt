@@ -1,0 +1,9 @@
+title: Generous women who supported Jesus
+type: event
+matthew:
+mark:
+luke: 8:1-3
+john:
+talk:
+notes:
+link:

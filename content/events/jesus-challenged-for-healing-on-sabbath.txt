@@ -1,0 +1,9 @@
+title: Jesus challenged for healing on Sabbath
+type: event
+matthew:
+mark:
+luke:
+john: 5:16-47
+talk:
+notes:
+link:

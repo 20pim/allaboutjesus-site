@@ -1,0 +1,11 @@
+title: Jesus the good shepherd
+type: event
+matthew: 9:35-36
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=hl1wZIy9q7I
+talk title: Jesus said - I am the Good Shepherd
+notes: coming soon
+old notes file: Notes - Jesus said I am the Good Shepherd.pdf
+link:

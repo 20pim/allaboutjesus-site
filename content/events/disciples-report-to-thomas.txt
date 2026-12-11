@@ -1,0 +1,9 @@
+title: Disciples report to Thomas
+type: event
+matthew:
+mark:
+luke:
+john: 20:25
+talk:
+notes:
+link:

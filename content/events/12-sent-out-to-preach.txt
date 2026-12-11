@@ -1,0 +1,11 @@
+title: 12 sent out to preach
+type: event
+matthew: 9:37-11:1
+mark: 6:7-13
+luke: 9:1-6
+john:
+talk: https://www.youtube.com/watch?v=guKFoXWDdck&t=398s
+talk title: Jesus sends out his 12 disciples
+notes: coming soon
+old notes file: Notes - Jesus sends out the 12 disciples.pdf
+link:

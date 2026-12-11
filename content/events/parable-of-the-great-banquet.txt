@@ -1,0 +1,11 @@
+title: Parable of the great banquet
+type: parable
+matthew:
+mark:
+luke: 14:15-24
+john:
+talk: http://www.youtube.com/watch?v=9dp8JkmBZq4
+talk title: Jesus and the parable of the great banquet
+notes: coming soon
+old notes file: Notes - Parable of the Great Banquet.pdf
+link:

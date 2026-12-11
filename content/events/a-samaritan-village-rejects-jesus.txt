@@ -1,0 +1,11 @@
+title: A Samaritan village rejects Jesus
+type: event
+matthew:
+mark:
+luke: 9:51-56
+john:
+talk: http://www.youtube.com/watch?v=uFiQg4iM9hc&feature=c4-overview-vl&list=PLk1F-6UoB5aoz5Fvz0Sz9ubfAXv1GRJwt
+talk title: Jesus is rejected in Samaria
+notes: coming soon
+old notes file: Notes - Jesus is rejected in Samaria.pdf
+link:

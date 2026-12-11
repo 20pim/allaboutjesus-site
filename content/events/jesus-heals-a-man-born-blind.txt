@@ -1,0 +1,11 @@
+title: Jesus heals a man born blind
+type: healing
+matthew:
+mark:
+luke:
+john: 9:1-34
+talk: https://www.youtube.com/watch?v=IjGMWuDDUa0&feature=youtu.be
+talk title: Jesus heals a man born blind
+notes: coming soon
+old notes file: Notes-Jesus heals a man born blind.pdf
+link:

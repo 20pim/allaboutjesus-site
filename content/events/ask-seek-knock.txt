@@ -1,0 +1,9 @@
+title: Ask, Seek, Knock
+type: event
+matthew: 7:7-12
+mark:
+luke: 11:9-13
+john:
+talk:
+notes:
+link:

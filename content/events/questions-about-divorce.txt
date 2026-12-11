@@ -1,0 +1,9 @@
+title: Questions about divorce
+type: event
+matthew: 19:3-12
+mark: 10:2-12
+luke:
+john:
+talk:
+notes:
+link:

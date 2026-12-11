@@ -1,0 +1,9 @@
+title: Conspiracy to kill Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 11:45-54
+talk:
+notes:
+link:

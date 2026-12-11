@@ -1,0 +1,9 @@
+title: Jesus is condemned and beaten by the Sanhedrin
+type: event
+matthew: 26:62-68
+mark: 14:60-65
+luke: 22:66-71
+john:
+talk:
+notes:
+link:

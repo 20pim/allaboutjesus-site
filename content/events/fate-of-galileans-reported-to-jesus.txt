@@ -1,0 +1,9 @@
+title: Fate of Galileans reported to Jesus
+type: event
+matthew:
+mark:
+luke: 13:1-5
+john:
+talk:
+notes:
+link:

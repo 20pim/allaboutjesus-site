@@ -1,0 +1,11 @@
+title: The resurrection of Jesus
+type: miracle
+matthew: 28:1-9
+mark: 16:1-10
+luke: 24:1-12
+john: 20:1-13
+talk: https://www.youtube.com/watch?v=PUykgUyCfpw&feature=youtu.be
+talk title: Jesus is Risen ( Easter Story) : Joy comes in the morning
+notes: coming soon
+old notes file: Notes - Joy comes in the morning.pdf
+link:

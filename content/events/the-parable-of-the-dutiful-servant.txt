@@ -1,0 +1,11 @@
+title: The Parable of the dutiful servant
+type: parable
+matthew:
+mark:
+luke: 17:7-10
+john:
+talk: https://www.youtube.com/watch?v=0T1ntwWmj9M
+talk title: Parable of the dutiful servant
+notes: coming soon
+old notes file: Notes - The Parable of the dutiful servant.pdf
+link:

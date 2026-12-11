@@ -1,0 +1,12 @@
+title: Parable of the Hidden Treasure
+type: parable
+matthew: 13:44
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=jKvVqEKxK8E
+talk title: Parable of the Hidden Treasure
+notes: coming soon
+old notes file: Notes - hidden treasure talk-1.pdf
+link: https://www.youtube.com/watch?v=XaHb5O1B8E4
+link title: Parable of the Hidden Treasure  - a 3 minute talk

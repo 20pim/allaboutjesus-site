@@ -1,0 +1,9 @@
+title: Jesus predicts day of crucifixion
+type: event
+matthew: 26:1-2
+mark:
+luke:
+john:
+talk:
+notes:
+link:

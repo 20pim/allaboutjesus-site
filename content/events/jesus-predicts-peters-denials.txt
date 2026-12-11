@@ -1,0 +1,9 @@
+title: Jesus predicts Peter's denials
+type: event
+matthew: 26:33-35
+mark: 14:29-31
+luke: 22:33-34
+john: 13:36-38
+talk:
+notes:
+link:

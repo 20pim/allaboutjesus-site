@@ -1,0 +1,11 @@
+title: Parable of the Good Samaritan
+type: parable
+matthew:
+mark:
+luke: 10:29-37
+john:
+talk: https://www.youtube.com/watch?v=adz0C7O1Q2s&t=1s
+talk title: The parable of the Good Samaritan
+notes: coming soon
+old notes file: Notes-Parable of the Good Samaritan.pdf
+link:

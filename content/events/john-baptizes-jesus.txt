@@ -1,0 +1,11 @@
+title: John baptizes Jesus
+type: event
+matthew: 3:13-17
+mark: 1:9-11
+luke: 3:21-23
+john: 1:29-34
+talk: https://www.youtube.com/watch?v=7rsBHDYPffs&t=12s
+talk title: Water Baptism and Spirit Baptism of Jesus
+notes: coming soon
+old notes file: Notes - Water and Spirit Baptism of Jesus.pdf
+link:

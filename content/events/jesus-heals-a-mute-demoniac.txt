@@ -1,0 +1,9 @@
+title: Jesus heals a mute demoniac
+type: healing
+matthew: 9:32-34
+mark:
+luke:
+john:
+talk:
+notes:
+link:

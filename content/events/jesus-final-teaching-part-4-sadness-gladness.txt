@@ -1,0 +1,9 @@
+title: Jesus final teaching Part 4 Sadness & Gladness
+type: event
+matthew:
+mark:
+luke:
+john: 16:16-24
+talk:
+notes:
+link:

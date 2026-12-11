@@ -1,0 +1,9 @@
+title: Jesus pays Temple tax with a miracle
+type: miracle
+matthew: 17:24-27
+mark:
+luke:
+john:
+talk:
+notes:
+link:

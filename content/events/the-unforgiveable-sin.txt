@@ -1,0 +1,9 @@
+title: The unforgiveable sin!
+type: event
+matthew: 10:32-33
+mark:
+luke: 12:8-12
+john:
+talk:
+notes:
+link:

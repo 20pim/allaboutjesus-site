@@ -1,0 +1,9 @@
+title: Temple debate about father Abraham
+type: event
+matthew:
+mark:
+luke:
+john: 8:31-59
+talk:
+notes:
+link:

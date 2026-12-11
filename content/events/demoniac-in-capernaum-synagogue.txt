@@ -1,0 +1,9 @@
+title: Demoniac in Capernaum Synagogue
+type: healing
+matthew:
+mark: 1:21-28
+luke: 4:33-37
+john:
+talk:
+notes:
+link:

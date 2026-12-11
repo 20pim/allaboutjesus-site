@@ -1,0 +1,9 @@
+title: Judas bargains to betray Jesus
+type: event
+matthew: 26:14-16
+mark: 14:10-11
+luke: 22:3-6
+john:
+talk:
+notes:
+link:

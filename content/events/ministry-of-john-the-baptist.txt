@@ -1,0 +1,9 @@
+title: Ministry of John the Baptist
+type: event
+matthew: 3:1-12
+mark: 1:1-8
+luke: 3:1-20
+john:
+talk:
+notes:
+link:

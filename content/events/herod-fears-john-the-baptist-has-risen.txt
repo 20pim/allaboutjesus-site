@@ -1,0 +1,9 @@
+title: Herod fears John the Baptist has risen
+type: event
+matthew:
+mark: 6:14-29
+luke: 9:7-9
+john:
+talk:
+notes:
+link:

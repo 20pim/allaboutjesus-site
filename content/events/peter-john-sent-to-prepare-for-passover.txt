@@ -1,0 +1,9 @@
+title: Peter & John sent to prepare for Passover
+type: event
+matthew: 26:17-19
+mark: 14:12-16
+luke: 22:7-13
+john:
+talk:
+notes:
+link:

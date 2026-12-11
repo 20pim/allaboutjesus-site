@@ -1,0 +1,9 @@
+title: How much you are worth
+type: event
+matthew: 10:28-31
+mark:
+luke: 12:4-6
+john:
+talk:
+notes:
+link:

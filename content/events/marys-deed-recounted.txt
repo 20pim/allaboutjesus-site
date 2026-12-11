@@ -1,0 +1,9 @@
+title: Mary's deed recounted
+type: event
+matthew: 26:6-13
+mark: 14:3-9
+luke:
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus is betrayed and arrested
+type: event
+matthew: 26:47-56
+mark: 14:43-52
+luke: 22:47-54
+john: 18:2-12
+talk:
+notes:
+link:

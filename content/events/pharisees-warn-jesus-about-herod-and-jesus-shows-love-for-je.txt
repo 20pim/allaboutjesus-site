@@ -1,0 +1,9 @@
+title: Pharisees warn Jesus about Herod and Jesus shows love for Jerusalem
+type: event
+matthew:
+mark:
+luke: 13:31-35
+john:
+talk:
+notes:
+link:

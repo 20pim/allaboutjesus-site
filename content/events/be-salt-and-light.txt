@@ -1,0 +1,11 @@
+title: Be Salt and Light
+type: saying
+matthew: 5:13-16
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=zvYaeOsBRNA
+talk title: Jesus said - Be Salt and Light
+notes: coming soon
+old notes file: Notes - Salt and Light sermon.pdf
+link:

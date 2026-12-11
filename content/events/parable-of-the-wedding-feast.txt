@@ -1,0 +1,9 @@
+title: Parable of the wedding feast
+type: parable
+matthew: 22:1-14
+mark:
+luke:
+john:
+talk:
+notes:
+link:

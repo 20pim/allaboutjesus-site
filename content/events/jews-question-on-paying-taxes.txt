@@ -1,0 +1,9 @@
+title: Jews question on paying taxes
+type: event
+matthew: 22:15-22
+mark: 12:13-17
+luke: 20:19-26
+john:
+talk:
+notes:
+link:

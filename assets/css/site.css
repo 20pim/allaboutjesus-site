@@ -1,0 +1,208 @@
+/*
+  allaboutjesus.info - site styles.
+  Recreated from the original Joomla/Artisteer "v1" template so the pages
+  look as they did. Colours, sizes and images match the old site.
+*/
+
+html { height: 100%; }
+
+body {
+  margin: 0;
+  padding: 0;
+  color: #000;
+  background-color: #f2ebd9;
+  min-width: 960px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, ol, li { margin: 0; padding: 0; }
+
+/* Soft glow behind the top of the page */
+#page-glare {
+  position: absolute;
+  left: 50%;
+  margin-left: -400px;
+  top: 0;
+  width: 800px;
+  height: 160px;
+  background: url("../images/template/page_gl.png") no-repeat;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sheet {
+  position: relative;
+  width: 960px;
+  margin: 0 auto;
+  background-color: #f2ebd9;
+  z-index: 1;
+}
+
+/* Header picture (contains the "allaboutjesus.info" title) */
+.header {
+  height: 230px;
+  background: url("../images/template/header.jpg") no-repeat center center;
+}
+.header a { display: block; height: 100%; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+}
+
+/* Top menu */
+.nav {
+  position: relative;
+  margin: 5px auto 0;
+  height: 37px;
+  background: url("../images/template/nav.png") repeat-x;
+}
+.nav ul { list-style: none; margin: 0; padding: 0; }
+.nav li { float: left; }
+.nav li.separator {
+  width: 2px;
+  height: 37px;
+  background: url("../images/template/menuseparator.png") no-repeat;
+}
+.nav a {
+  position: relative;
+  display: block;
+  height: 37px;
+  line-height: 37px;
+  padding: 0 28px;
+  color: #f2ebd9;
+  font-weight: bold;
+  font-size: 14px;
+  text-decoration: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.nav a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 121px;
+  background-image: url("../images/template/menuitem.png");
+  z-index: -1;
+}
+.nav a::before { left: 0; right: 0; background-position: left top; }
+.nav a:hover::before { top: -42px; }
+.nav a.active::before { top: -84px; }
+
+.content {
+  padding: 10px 0 20px;
+  font-size: 16px;
+}
+/* Links in the page body used the browser's normal blue, underlined style */
+
+/* Footer */
+.footer {
+  background: #000;
+  color: #f2ebd9;
+  font-size: 11px;
+  text-align: center;
+  padding: 5px 10px;
+  min-height: 32px;
+  line-height: 32px;
+}
+
+/* Placeholder notice, used wherever something is still to come */
+.placeholder-note {
+  display: inline-block;
+  background: #fffbe0;
+  border: 1px dashed #b08d57;
+  color: #5c4a2e;
+  font-size: 13px;
+  padding: 6px 10px;
+  margin: 8px 0;
+}
+
+/* ---------- Welcome page ---------- */
+.welcome-intro { width: 960px; border-collapse: collapse; margin-top: 20px; }
+.welcome-intro td { vertical-align: top; padding: 0; }
+.welcome-intro .text { width: 515px; }
+.welcome-intro .text div { margin-bottom: 18px; }
+.welcome-intro .gap { width: 14px; }
+.welcome-intro .picture { width: 415px; }
+
+.picks { width: 960px; margin-top: 40px; border-collapse: collapse; }
+.picks td { text-align: center; padding: 0; vertical-align: top; }
+.picks .splitter img { width: 850px; height: 60px; }
+.picks .label {
+  font-size: 18px;
+  font-weight: bold;
+  font-style: italic;
+  padding: 20px 0 22px;
+}
+.picks .cell { width: 220px; }
+.picks img { display: block; }
+.picks .gap { width: 24px; }
+
+/* ---------- Timeline page ---------- */
+.timeline-intro h1 { font-size: 24px; font-weight: normal; margin: 30px 0 18px; }
+.timeline-intro p { width: 900px; margin-bottom: 20px; }
+.timeline-intro .key { display: block; margin: 10px 0 30px; }
+
+table.timeline {
+  width: 963px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+table.timeline td {
+  padding: 0;
+  height: 30px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 16px;
+}
+table.timeline tr.headings td {
+  height: 40px;
+  vertical-align: top;
+  background-color: #775f39;
+}
+table.timeline tr.headings img { display: block; margin: 0 auto; }
+table.timeline .refs a { font-weight: bold; display: inline-block; margin: 0 2px; }
+table.timeline .button img { display: block; margin: 0 auto; }
+table.timeline .button.pending > span { position: relative; display: block; width: 75px; margin: 0 auto; }
+table.timeline .button.pending img { opacity: 0.35; }
+table.timeline .button.pending em {
+  position: absolute;
+  left: 0; right: 0; bottom: 1px;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: bold;
+  color: #5c4a2e;
+  line-height: 1;
+}
+
+/* Colour of each kind of event (matches the key picture) */
+tr.type-parable td.coloured { background-color: #fbd4b3; }
+tr.type-healing td.coloured { background-color: #d7e3bd; }
+tr.type-miracle td.coloured { background-color: #b7dde8; }
+tr.type-saying  td.coloured { background-color: #f0ff00; }
+
+/* List of notes underneath the timeline */
+.notes-list { margin: 30px 0 10px; font-size: 13px; }
+.notes-list table { border-collapse: collapse; }
+.notes-list td { padding: 3px 12px 3px 0; }
+.notes-list tr:nth-child(odd) { background: #ece3cb; }
+.notes-list img { vertical-align: middle; margin-right: 6px; }
+.notes-list .pending { color: #8a7a5c; font-style: italic; }
+
+/* ---------- About page ---------- */
+.about h1 { font-size: 28px; font-weight: normal; margin: 20px 0; }
+.about img { margin: 5px 0 10px; }
+.about p { font-size: 18px; margin: 12px 0; width: 900px; }
+
+/* ---------- Contact page ---------- */
+.contact { font-size: 13px; }
+.contact fieldset {
+  border: 1px solid #ccc;
+  margin: 15px 0;
+  padding: 15px;
+  width: 600px;
+}
+.contact legend { font-weight: bold; font-size: 1.5em; padding: 0 10px; }
+.contact label { display: inline-block; width: 260px; vertical-align: top; }
+.contact p { margin: 8px 0; }
+.contact .required { color: #f00; font-size: 18px; }
+.contact input, .contact select, .contact textarea { font-family: inherit; font-size: 13px; }

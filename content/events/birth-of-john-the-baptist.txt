@@ -1,0 +1,9 @@
+title: Birth of John the Baptist
+type: event
+matthew:
+mark:
+luke: 1:57-80
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,11 @@
+title: Jesus feeds 4,000
+type: miracle
+matthew: 15:32-39
+mark: 8:1-10
+luke:
+john:
+talk: https://www.youtube.com/watch?v=wqrp7sXha68&feature=youtu.be
+talk title: Jesus feeds the 4000
+notes: coming soon
+old notes file: Notes - Jesus feeds the 4000.pdf
+link:

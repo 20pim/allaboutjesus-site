@@ -1,0 +1,11 @@
+title: Jesus heals a Centurion's servant
+type: healing
+matthew: 8:5-13
+mark:
+luke: 7:1-10
+john:
+talk: https://www.youtube.com/watch?v=mdSCrEQOTVM
+talk title: Jesus heals the centurions servant
+notes: coming soon
+old notes file: Notes - Jesus heals the Centurions servant.pdf
+link:

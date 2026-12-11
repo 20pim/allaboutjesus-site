@@ -1,0 +1,9 @@
+title: Jesus travels toward Jerusalem
+type: event
+matthew:
+mark:
+luke: 13:22
+john:
+talk:
+notes:
+link:

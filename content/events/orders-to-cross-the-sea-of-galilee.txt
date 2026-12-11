@@ -1,0 +1,9 @@
+title: Orders to cross the Sea of Galilee
+type: event
+matthew: 8:18
+mark: 4:35
+luke: 8:22
+john:
+talk:
+notes:
+link:

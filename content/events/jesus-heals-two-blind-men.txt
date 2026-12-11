@@ -1,0 +1,9 @@
+title: Jesus heals two blind men
+type: healing
+matthew: 9:27-31
+mark:
+luke:
+john:
+talk:
+notes:
+link:

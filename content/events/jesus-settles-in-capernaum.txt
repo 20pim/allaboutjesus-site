@@ -1,0 +1,9 @@
+title: Jesus settles in Capernaum
+type: event
+matthew: 4:13-17
+mark: 1:14-15
+luke: 4:31-32
+john:
+talk:
+notes:
+link:

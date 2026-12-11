@@ -1,0 +1,9 @@
+title: Jesus appears to women who report to the disciples
+type: event
+matthew: 28:9-10
+mark: 16:9-11
+luke:
+john: 20:14-18
+talk:
+notes:
+link:

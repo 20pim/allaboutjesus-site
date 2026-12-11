@@ -1,0 +1,9 @@
+title: Peter's mother-in-law healed
+type: healing
+matthew: 8:14-17
+mark: 1:29-31
+luke: 4:38-39
+john:
+talk:
+notes:
+link:

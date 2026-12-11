@@ -1,0 +1,9 @@
+title: Jesus accuses Pharisees and lawyers
+type: event
+matthew:
+mark:
+luke: 11:37-54
+john:
+talk:
+notes:
+link:

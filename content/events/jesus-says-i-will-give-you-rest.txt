@@ -1,0 +1,11 @@
+title: Jesus says I will give you rest
+type: event
+matthew: 11:25-30
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=aVj4CD4UH0o
+talk title: Jesus said I will give you rest (from stress !)
+notes: coming soon
+old notes file: 80 Notes -Come to me and find rest.pdf
+link:

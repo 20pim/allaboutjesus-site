@@ -1,0 +1,9 @@
+title: Many healed at sunset
+type: healing
+matthew:
+mark: 1:32-34
+luke: 4:40-41
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus is questioned, and Peters denials
+type: event
+matthew: 26:57-75
+mark: 14:53-72
+luke: 22:54-65
+john: 18:13-27
+talk:
+notes:
+link:

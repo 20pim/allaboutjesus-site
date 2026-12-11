@@ -1,0 +1,9 @@
+title: The temple cleansing
+type: event
+matthew: 21:12-13
+mark: 11:15-17
+luke: 19:45-46
+john: 2:13-25
+talk:
+notes:
+link:

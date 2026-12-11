@@ -1,0 +1,11 @@
+title: Trust in God
+type: event
+matthew: 6:24-34
+mark:
+luke: 12:22-31
+john:
+talk: https://www.youtube.com/watch?v=AOLOW2a0S8Q
+talk title: Jesus said Seek first the Kingdom of God
+notes: coming soon
+old notes file: 87 Notes - Seek first the kingdom of God.pdf
+link:

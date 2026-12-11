@@ -1,0 +1,9 @@
+title: Jesus cries out in the temple
+type: event
+matthew:
+mark:
+luke:
+john: 7:25-31
+talk:
+notes:
+link:

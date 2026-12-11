@@ -1,0 +1,11 @@
+title: Family seeks Jesus
+type: event
+matthew: 12:46-50
+mark: 3:31-35
+luke: 8:19-21
+john:
+talk: https://www.youtube.com/watch?v=oRs89BI29II&feature=youtu.be
+talk title: Mother and Brothers Mark 3:31-35
+notes: coming soon
+old notes file: 82 Notes - You are my mother and brothers.pdf
+link:

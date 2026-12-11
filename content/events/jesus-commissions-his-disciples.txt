@@ -1,0 +1,9 @@
+title: Jesus commissions his disciples
+type: event
+matthew: 28:16-20
+mark: 16:15-18
+luke: 24:44-49
+john:
+talk:
+notes:
+link:

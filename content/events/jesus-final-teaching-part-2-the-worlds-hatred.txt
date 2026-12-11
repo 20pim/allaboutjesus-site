@@ -1,0 +1,9 @@
+title: Jesus final teaching Part 2 The Worlds hatred
+type: event
+matthew:
+mark:
+luke:
+john: 15:18-16:4
+talk:
+notes:
+link:

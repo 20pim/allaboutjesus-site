@@ -1,0 +1,9 @@
+title: Jesus in the Garden of Gethsemane
+type: event
+matthew: 26:36-46
+mark: 14:32-42
+luke: 22:39-46
+john: 18:1
+talk:
+notes:
+link:

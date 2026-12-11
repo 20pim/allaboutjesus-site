@@ -1,0 +1,9 @@
+title: Jesus rejoices
+type: event
+matthew:
+mark:
+luke: 10:21-24
+john:
+talk:
+notes:
+link:

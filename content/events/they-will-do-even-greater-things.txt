@@ -1,0 +1,11 @@
+title: They will do even greater things
+type: saying
+matthew:
+mark:
+luke:
+john: 14:8-21
+talk: https://www.youtube.com/watch?v=ZoTH1mwIRdw
+talk title: Jesus said - They will do even greater things
+notes: coming soon
+old notes file: Notes - Greater things sermon.pdf
+link:

@@ -1,0 +1,9 @@
+title: Simon of Cyrene bears the cross
+type: event
+matthew: 27:31-32
+mark: 15:20-21
+luke: 23:26
+john:
+talk:
+notes:
+link:

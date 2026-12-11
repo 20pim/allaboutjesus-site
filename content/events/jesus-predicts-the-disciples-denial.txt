@@ -1,0 +1,9 @@
+title: Jesus predicts the disciples' denial
+type: event
+matthew: 26:31-32
+mark: 14:22-28
+luke:
+john:
+talk:
+notes:
+link:

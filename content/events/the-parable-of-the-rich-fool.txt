@@ -1,0 +1,11 @@
+title: The Parable of the Rich Fool
+type: parable
+matthew:
+mark:
+luke: 12:13-21
+john:
+talk: http://www.youtube.com/watch?v=qRijnpy_mes
+talk title: Parable of the Rich Fool
+notes: coming soon
+old notes file: Notes - The Rich Fool  sermon.pdf
+link:

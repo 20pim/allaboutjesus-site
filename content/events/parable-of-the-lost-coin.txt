@@ -1,0 +1,11 @@
+title: Parable of the lost coin
+type: parable
+matthew:
+mark:
+luke: 15:8-10
+john:
+talk: https://www.youtube.com/watch?v=9qccPk8ks0E
+talk title: Parable of the Lost Coin
+notes: coming soon
+old notes file: Notes - Parable of the Lost Coin.pdf
+link:

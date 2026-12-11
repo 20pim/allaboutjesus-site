@@ -1,0 +1,11 @@
+title: Jesus walks on water
+type: miracle
+matthew: 14:22-33
+mark: 6:45-52
+luke:
+john: 6:15-21
+talk: https://www.youtube.com/watch?v=gJ10z3qUWKQ
+talk title: Jesus Walks on Water
+notes: coming soon
+old notes file: Notes - Jesus Walks on Water.pdf
+link:

@@ -1,0 +1,9 @@
+title: Jesus instructs disciples on Sin & Faith
+type: event
+matthew:
+mark:
+luke: 17:1-6
+john:
+talk:
+notes:
+link:

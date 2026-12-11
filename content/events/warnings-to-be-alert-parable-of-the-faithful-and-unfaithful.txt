@@ -1,0 +1,9 @@
+title: Warnings to be alert & parable of the faithful and unfaithful servants
+type: event
+matthew: 24:34-51
+mark: 13:30-37
+luke: 21:32-36
+john:
+talk:
+notes:
+link:

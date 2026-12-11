@@ -1,0 +1,9 @@
+title: Jesus at the festival of shelters
+type: event
+matthew:
+mark:
+luke:
+john: 7:11-24
+talk:
+notes:
+link:

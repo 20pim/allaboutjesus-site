@@ -1,0 +1,9 @@
+title: Jesus tells Simon he prayed for him
+type: event
+matthew:
+mark:
+luke: 22:31-32
+john:
+talk:
+notes:
+link:

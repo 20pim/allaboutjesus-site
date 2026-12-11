@@ -1,0 +1,9 @@
+title: Disciples reward
+type: event
+matthew: 19:27-30
+mark: 10:28-31
+luke: 18:28-30
+john:
+talk:
+notes:
+link:

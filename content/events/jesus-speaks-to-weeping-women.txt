@@ -1,0 +1,9 @@
+title: Jesus speaks to weeping women
+type: event
+matthew:
+mark:
+luke: 23:27-32
+john:
+talk:
+notes:
+link:

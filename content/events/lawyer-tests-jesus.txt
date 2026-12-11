@@ -1,0 +1,9 @@
+title: Lawyer tests Jesus
+type: event
+matthew:
+mark:
+luke: 10:25-28
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: People come early to hear Jesus teach
+type: event
+matthew:
+mark:
+luke: 21:37-38
+john:
+talk:
+notes:
+link:

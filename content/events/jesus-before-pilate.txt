@@ -1,0 +1,9 @@
+title: Jesus before Pilate
+type: event
+matthew: 27:11-14
+mark: 15:1-5
+luke: 23:1-7
+john: 18:29-38
+talk:
+notes:
+link:

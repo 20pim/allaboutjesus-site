@@ -1,0 +1,9 @@
+title: Chief priests conspire to kill Lazarus
+type: event
+matthew:
+mark:
+luke:
+john: 12:10-11
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: The 1st disciples
+type: event
+matthew:
+mark:
+luke:
+john: 1:35-51
+talk:
+notes:
+link:

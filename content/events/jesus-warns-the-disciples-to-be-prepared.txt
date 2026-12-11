@@ -1,0 +1,9 @@
+title: Jesus warns the disciples to be prepared
+type: event
+matthew:
+mark:
+luke: 25:35-38
+john:
+talk:
+notes:
+link:

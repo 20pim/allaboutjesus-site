@@ -1,0 +1,11 @@
+title: Jesus questions Peter 3 times
+type: event
+matthew:
+mark:
+luke:
+john: 21:15-23
+talk: https://www.youtube.com/watch?v=Q4F6NzIIqyw
+talk title: Jesus & Peter: Do you love me?
+notes: coming soon
+old notes file: Notes - Jesus and Peter - Do you love me.pdf
+link:

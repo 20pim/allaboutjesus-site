@@ -1,0 +1,9 @@
+title: Parable of the fig tree
+type: parable
+matthew: 24:32-33
+mark: 13:28-29
+luke: 21:29-31
+john:
+talk:
+notes:
+link:
