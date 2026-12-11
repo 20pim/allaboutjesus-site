@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timeline &amp; Talks – allaboutjesus.info</title>
+  <meta name="description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<!-- The header, menu and footer are the same on every page.
+     If you change one of them, change it on every page. -->
+<a class="skip-link" href="#main">Skip to the content</a>
+<header>
+  <div class="masthead">
+    <a href="index.html"><img src="assets/images/template/header.jpg" alt="allaboutjesus.info, home page" width="960" height="230"></a>
+  </div>
+  <nav class="site-nav" aria-label="Main menu">
+    <div class="container nav-inner">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="timeline.html" aria-current="page">Timeline &amp; Talks</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+        <li><a href="links.html">Links to Jesus</a></li>
+      </ul>
+      <a class="nav-youtube" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg><span>YouTube channel</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<div class="container page-head">
+  <span class="eyebrow">Timeline &amp; Talks</span>
+  <h1>Welcome to the timeline</h1>
+  <p class="lead">Explore the life of Jesus in chronological order. Each event has up to four scripture passages linked to it: click one to read it straight away.</p>
+  <p>Where you see a green <strong>Listen</strong> button, it takes you to my YouTube talk on that event. <strong>Read</strong> opens the notes I made for the talk, which you may use freely. <strong>Link</strong> takes you to something else I think you might find useful.</p>
+</div>
+
+<div class="container">
+  <div class="tools" role="search" aria-label="Find an event">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <label class="visually-hidden" for="tl-search">Search the timeline</label>
+      <input id="tl-search" type="search" placeholder="Search events, e.g. Lazarus, sower, Bethlehem" autocomplete="off">
+    </div>
+    <div class="filters" id="tl-filters" aria-label="Show only">
+      <button class="chip" type="button" data-type="" aria-pressed="true">All events</button>
+      <button class="chip" type="button" data-type="parable" aria-pressed="false"><span class="swatch swatch-parable" aria-hidden="true"></span>Parables</button>
+      <button class="chip" type="button" data-type="healing" aria-pressed="false"><span class="swatch swatch-healing" aria-hidden="true"></span>Healing miracles</button>
+      <button class="chip" type="button" data-type="miracle" aria-pressed="false"><span class="swatch swatch-miracle" aria-hidden="true"></span>Other miracles</button>
+      <button class="chip" type="button" data-type="saying" aria-pressed="false"><span class="swatch swatch-saying" aria-hidden="true"></span>Sayings</button>
+      <label class="toggle"><input type="checkbox" id="tl-talks"> Only events with a talk</label>
+    </div>
+    <p class="result-count" id="tl-count" aria-live="polite"></p>
+  </div>
+
+  <!-- The timeline below is built from the files in content/events,
+       in the order (and chapters) given by content/timeline.txt -->
+  <div class="tl-layout">
+    <nav class="chapters" aria-label="Chapters">
+      <h2>Chapters</h2>
+      <ol id="tl-chapters"></ol>
+    </nav>
+    <div id="timeline">
+      <p class="empty-state">Loading the timeline&hellip;</p>
+      <noscript><p class="empty-state">Please turn on JavaScript to see the timeline.</p></noscript>
+    </div>
+  </div>
+
+  <section class="notes-download card" id="notes-list" hidden aria-labelledby="notes-heading">
+    <h2 id="notes-heading">Sermon notes to download</h2>
+    <ul></ul>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">allaboutjesus.info</p>
+      <p>Talks, notes and a timeline of the life, teaching and miracles of Jesus, by Kevin Elliott.</p>
+    </div>
+    <nav aria-label="Footer menu">
+      <h2>Explore</h2>
+      <ul>
+          <li><a href="index.html">Welcome</a></li>
+          <li><a href="timeline.html">Timeline &amp; Talks</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="contact.html">Contact Me</a></li>
+          <li><a href="links.html">Links to Jesus</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Watch</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-base">
+    <div class="container">
+      <!-- The year below is a secret door to the old (classic) website. -->
+      Copyright &copy; <a class="since" href="../classic/index.html" title="Step back in time" data-portal>2013</a>&ndash;present Kevin Elliott. All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<!-- Not part of the first redesign: a way back to the current website. -->
+<a class="version-return" href="../index.html">&larr; Back to the current website</a>
+</body>
+</html>

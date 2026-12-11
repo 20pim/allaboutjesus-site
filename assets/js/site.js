@@ -1,12 +1,13 @@
 /*
-  allaboutjesus.info - the new website's script.
+  allaboutjesus.info — the website's script.
 
-  - opens and closes the menu on phones
+  - the header and the menu on phones
   - builds the timeline from the small text files in the content folder
-    (content/timeline.txt gives the order and chapters, content/events has one
-    file per event)
-  - builds the four "My pick from recent talks" cards (content/home-picks.txt)
-  - the secret door to the classic site (see "Easter egg" at the bottom)
+    (content/timeline.txt gives the order and chapters, content/events has
+    one file per event)
+  - the Welcome page's talks, chapters and numbers
+  - the talk player, so talks play without leaving the site
+  - the time machine (the hidden way to visit earlier versions of the site)
 
   No build step: the browser reads the text files directly.
 */
@@ -20,14 +21,19 @@
     { key: 'john', book: 'John', short: 'John' }
   ];
   var TYPE_NAMES = { parable: 'Parable', healing: 'Healing', miracle: 'Miracle', saying: 'Saying' };
+  var TYPE_COLOURS = { parable: 'var(--parable)', healing: 'var(--healing)', miracle: 'var(--miracle)', saying: 'var(--saying)' };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var ICONS = {
+  var ICON = {
     play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
     doc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4"/></svg>',
-    link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>'
+    link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>',
+    clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
   };
 
   // ---------- Small helpers ----------
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
 
   // Read "name: value" lines. Lines starting with # are comments.
   function parseFields(text) {
@@ -59,6 +65,8 @@
     return String(s).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   }
 
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+
   function extLink(href, inner, attrs) {
     return '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer"' + (attrs || '') + '>' + inner + '</a>';
   }
@@ -67,14 +75,16 @@
     var m = /(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/.exec(url || '');
     return m ? m[1] : '';
   }
+  function thumb(id) {
+    return id ? '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">' : '';
+  }
 
   // "13:1-9 13:18-23", "Acts 1:16-20" or "1st Cor 15:5" -> links to Bible Gateway (NIV)
-  function scripture(value, gospel) {
-    if (!value) return '';
+  function passages(value, gospel) {
     var links = [];
     var re = /((?:[1-3](?:st|nd|rd)?\s+)?[A-Za-z]+\s+)?(\d+:\d+(?:-\d+(?::\d+)?)?)/g;
-    var m, label = gospel.short;
-    while ((m = re.exec(value))) {
+    var m;
+    while ((m = re.exec(value || ''))) {
       var book = gospel.book;
       var shown = m[2];
       if (m[1]) {
@@ -82,71 +92,18 @@
         shown = m[0].trim();
       }
       var url = 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(book + ' ' + m[2]) + '&version=NIV';
-      links.push(extLink(url, esc(shown), ' aria-label="' + esc(book + ' ' + m[2]) + ' (opens Bible Gateway)"'));
+      links.push(extLink(url, esc(shown), ' title="' + esc(book + ' ' + m[2]) + '" aria-label="' + esc(book + ' ' + m[2]) + ' (opens Bible Gateway)"'));
     }
-    if (!links.length) links.push(esc(value));
-    return '<span class="ref"><b>' + label + '</b>' + links.join(', ') + '</span>';
+    if (!links.length && value) links.push(esc(value));
+    return links;
   }
 
-  // ---------- Menu on phones ----------
-  function setUpMenu() {
-    var nav = document.querySelector('.site-nav');
-    var btn = nav && nav.querySelector('.nav-toggle');
-    if (!btn) return;
-    btn.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        btn.focus();
-      }
-    });
-  }
-
-  // ---------- Timeline ----------
   function isSoon(notes) { return /^coming soon$/i.test(notes || ''); }
 
-  function eventItem(ev) {
-    var type = (ev.type || 'event').toLowerCase();
-    var title = ev.title || '';
-    var refs = GOSPELS.map(function (g) { return scripture(ev[g.key], g); }).join('');
-
-    var acts = '';
-    if (ev.talk) {
-      acts += extLink(ev.talk, ICONS.play + 'Listen',
-        ' class="act act-listen" title="' + esc(ev['talk title'] || 'Listen to the talk') + '"' +
-        ' aria-label="Listen to the talk: ' + esc(ev['talk title'] || title) + ' (YouTube)"');
-    }
-    if (isSoon(ev.notes)) {
-      acts += '<span class="act act-soon" title="The notes for this talk are being added">' + ICONS.doc + 'Notes soon</span>';
-    } else if (ev.notes) {
-      acts += extLink(ev.notes, ICONS.doc + 'Read',
-        ' class="act act-read" aria-label="Read the notes for ' + esc(title) + ' (PDF)"');
-    }
-    if (ev.link) {
-      acts += extLink(ev.link, ICONS.link + 'Link',
-        ' class="act act-link" title="' + esc(ev['link title'] || 'A related link') + '"' +
-        ' aria-label="' + esc(ev['link title'] || 'Related link for ' + title) + '"');
-    }
-
-    return '<li class="tl-item type-' + esc(type) + '" id="' + esc(ev._name) + '">' +
-      '<span class="tl-dot" aria-hidden="true"></span>' +
-      '<div><h3 class="tl-title"><a href="#' + esc(ev._name) + '">' + esc(title) + '</a>' +
-      (TYPE_NAMES[type] ? '<span class="tag">' + TYPE_NAMES[type] + '</span>' : '') + '</h3>' +
-      (refs ? '<div class="refs">' + refs + '</div>' : '') + '</div>' +
-      (acts ? '<div class="tl-actions">' + acts + '</div>' : '') +
-      '</li>';
-  }
-
-  function buildTimeline() {
-    var box = document.getElementById('timeline');
-    if (!box) return;
-
-    fetchText('content/timeline.txt').then(function (text) {
-      // Lines: "## Chapter name", "event-file-name", "---" (classic site only) or "# comment"
+  // ---------- Reading the timeline (shared by the Welcome and Timeline pages) ----------
+  // Returns [{ title, id, events: [...] }]. With withEvents=false only counts are read.
+  function loadTimeline(withEvents) {
+    return fetchText('content/timeline.txt').then(function (text) {
       var chapters = [];
       var current = null;
       var jobs = [];
@@ -159,27 +116,159 @@
         if (!current) { current = { title: 'The life of Jesus', events: [] }; chapters.push(current); }
         var list = current.events;
         var slot = list.length;
-        list.push(null);
-        jobs.push(fetchText('content/events/' + line + '.txt').then(parseFields).catch(function (e) {
-          console.warn('Missing timeline file:', e.message);
-          return { title: '(missing file: ' + line + '.txt)' };
-        }).then(function (ev) { ev._name = line; list[slot] = ev; }));
+        list.push({ _name: line });
+        if (withEvents) {
+          jobs.push(fetchText('content/events/' + line + '.txt').then(parseFields).catch(function (e) {
+            console.warn('Missing timeline file:', e.message);
+            return { title: '(missing file: ' + line + '.txt)' };
+          }).then(function (ev) { ev._name = line; list[slot] = ev; }));
+        }
       });
+      chapters.forEach(function (c, i) { c.id = 'chapter-' + slug(c.title); c.n = i + 1; });
       return Promise.all(jobs).then(function () { return chapters; });
-    }).then(function (chapters) {
-      chapters.forEach(function (c) { c.id = 'chapter-' + slug(c.title); });
+    });
+  }
+
+  // ---------- Header and menu ----------
+  function setUpHeader() {
+    var header = $('.site-header');
+    var btn = $('.menu-button');
+    if (!header) return;
+    var onScroll = function () { header.classList.toggle('solid', window.scrollY > 24); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    if (!btn) return;
+    function setOpen(open) {
+      document.body.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function () { setOpen(!document.body.classList.contains('menu-open')); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('menu-open')) { setOpen(false); btn.focus(); }
+    });
+    $$('.site-nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+  }
+
+  // ---------- Gentle reveal on scroll ----------
+  function setUpReveal() {
+    var items = $$('.reveal');
+    if (!('IntersectionObserver' in window) || reduceMotion) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); obs.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { obs.observe(el); });
+  }
+
+  // ---------- Dialogs (talk player and time machine) ----------
+  function openDialog(d) {
+    if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+  }
+  function closeDialog(d) {
+    if (typeof d.close === 'function') d.close(); else d.removeAttribute('open');
+  }
+  function setUpDialogs() {
+    $$('dialog').forEach(function (d) {
+      d.addEventListener('click', function (e) {
+        if (e.target === d || e.target.closest('[data-close]')) {
+          if (e.target.closest('a[data-close]')) e.preventDefault();
+          closeDialog(d);
+        }
+      });
+    });
+  }
+
+  // A YouTube video in the page. Uses youtube-nocookie.com, so no tracking until a talk is played.
+  function embed(box, id, start) {
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' + (start ? '&start=' + start : '') +
+      '" title="Talk on YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    box.classList.add('playing');
+  }
+  function startTime(url) {
+    var m = /[?&]t=(\d+)s?/.exec(url || '');
+    return m ? m[1] : '';
+  }
+
+  function playTalk(url, title, meta) {
+    var player = $('#player');
+    var id = youTubeId(url);
+    if (!player || !id) { window.open(url, '_blank', 'noopener'); return; }
+    $('#player-title').textContent = title;
+    $('#player-meta').textContent = meta || '';
+    $('#player-yt').href = url;
+    embed($('#player-video'), id, startTime(url));
+    openDialog(player);
+    if (!player._wired) {
+      player._wired = true;
+      player.addEventListener('close', function () { $('#player-video').innerHTML = ''; });
+    }
+  }
+
+  // ---------- Timeline page ----------
+  function eventRow(ev) {
+    var type = (ev.type || 'event').toLowerCase();
+    var title = ev.title || '';
+    var refsText = [];
+    var cells = GOSPELS.map(function (g) {
+      var links = passages(ev[g.key], g);
+      if (links.length) refsText.push(g.short + ' ' + ev[g.key]);
+      return '<span class="g' + (links.length ? ' has' : '') + '">' +
+        '<span class="lbl">' + g.short + '</span>' +
+        (links.length ? links.join('<br>') : '<span class="none" aria-hidden="true">&middot;</span>') + '</span>';
+    }).join('');
+
+    var acts = '';
+    if (ev.talk) {
+      acts += '<a class="act act-listen" href="' + esc(ev.talk) + '" target="_blank" rel="noopener" data-play' +
+        ' data-title="' + esc(ev['talk title'] || title) + '" data-meta="' + esc(title + (refsText.length ? ' · ' + refsText.join(' · ') : '')) + '"' +
+        ' aria-label="Listen to the talk: ' + esc(ev['talk title'] || title) + '">' + ICON.play + 'Listen</a>';
+    }
+    if (isSoon(ev.notes)) {
+      acts += '<span class="act act-soon" title="Notes coming soon" aria-label="Notes coming soon">' + ICON.clock + '<span class="w">Notes soon</span></span>';
+    } else if (ev.notes) {
+      acts += extLink(ev.notes, ICON.doc + 'Read', ' class="act act-read" aria-label="Read the notes for ' + esc(title) + ' (PDF)"');
+    }
+    if (ev.link) {
+      acts += extLink(ev.link, ICON.link + 'Link', ' class="act act-link" title="' + esc(ev['link title'] || 'A related link') + '"' +
+        ' aria-label="' + esc(ev['link title'] || 'Related link for ' + title) + '"');
+    }
+
+    return '<li class="h-row type-' + esc(type) + '" id="' + esc(ev._name) + '">' +
+      '<h3 class="h-title"><a href="#' + esc(ev._name) + '">' + esc(title) + '</a>' +
+      (TYPE_NAMES[type] ? '<span class="kind">' + TYPE_NAMES[type] + '</span>' : '') + '</h3>' +
+      '<div class="refs-m">' + cells + '</div>' +
+      '<div class="acts">' + acts + '</div></li>';
+  }
+
+  function buildTimeline() {
+    var box = $('#timeline');
+    if (!box) return;
+    loadTimeline(true).then(function (chapters) {
       box.innerHTML = chapters.map(function (c) {
         var talks = c.events.filter(function (ev) { return ev.talk; }).length;
         return '<section class="chapter" id="' + c.id + '" aria-labelledby="' + c.id + '-h">' +
-          '<div class="chapter-head"><h2 id="' + c.id + '-h">' + esc(c.title) + '</h2>' +
-          '<span class="meta">' + c.events.length + ' events' + (talks ? ' &middot; ' + talks + (talks === 1 ? ' talk' : ' talks') : '') + '</span></div>' +
-          '<ol class="tl">' + c.events.map(eventItem).join('') + '</ol></section>';
-      }).join('') + '<p class="empty-state" id="tl-none" hidden>No events match. Try another word, or show all events.</p>';
+          '<div class="chapter-head"><span class="chapter-num" aria-hidden="true">' + pad(c.n) + '</span>' +
+          '<h2 id="' + c.id + '-h">' + esc(c.title) + '</h2>' +
+          '<span class="meta"><span data-count>' + c.events.length + '</span> events' + (talks ? ' &middot; ' + talks + (talks === 1 ? ' talk' : ' talks') : '') + '</span></div>' +
+          '<ol class="harmony">' +
+          '<li class="h-row h-head" aria-hidden="true"><span>Event</span><span>Matthew</span><span>Mark</span><span>Luke</span><span>John</span><span>Talk &amp; notes</span></li>' +
+          c.events.map(eventRow).join('') + '</ol></section>';
+      }).join('') + '<p class="empty-state" id="tl-none" hidden>Nothing matches that. Try another word, or show everything.</p>';
 
-      document.getElementById('tl-chapters').innerHTML = chapters.map(function (c) {
-        return '<li><a href="#' + c.id + '" data-chapter="' + c.id + '">' + esc(c.title) +
-          ' <span class="n">' + c.events.length + '</span></a></li>';
+      $('#tl-chapters').innerHTML = chapters.map(function (c) {
+        return '<li><a href="#' + c.id + '" data-chapter="' + c.id + '"><span class="n">' + pad(c.n) + '</span><span>' + esc(c.title) + '</span></a></li>';
       }).join('');
+
+      box.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-play]');
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        playTalk(a.href, a.getAttribute('data-title'), a.getAttribute('data-meta'));
+      });
 
       buildNotesList(chapters);
       setUpFilters(chapters);
@@ -196,32 +285,30 @@
   }
 
   function buildNotesList(chapters) {
-    var section = document.getElementById('notes-list');
+    var section = $('#notes-list');
     if (!section) return;
     var ready = [];
-    chapters.forEach(function (c) {
-      c.events.forEach(function (ev) { if (ev.notes && !isSoon(ev.notes)) ready.push(ev); });
-    });
+    chapters.forEach(function (c) { c.events.forEach(function (ev) { if (ev.notes && !isSoon(ev.notes)) ready.push(ev); }); });
     if (!ready.length) return; // nothing to list until some notes are added
-    section.querySelector('ul').innerHTML = ready.map(function (ev) {
-      return '<li>' + extLink(ev.notes, esc(ev.title)) + '</li>';
-    }).join('');
+    $('ul', section).innerHTML = ready.map(function (ev) { return '<li>' + extLink(ev.notes, esc(ev.title)) + '</li>'; }).join('');
     section.hidden = false;
   }
 
   function setUpFilters(chapters) {
-    var search = document.getElementById('tl-search');
-    var chips = document.querySelectorAll('#tl-filters .chip');
-    var talksOnly = document.getElementById('tl-talks');
-    var count = document.getElementById('tl-count');
+    var search = $('#tl-search');
+    var chips = $$('.filters .chip');
+    var talksOnly = $('#tl-talks');
+    var count = $('#tl-count');
     var total = 0;
     var state = { type: '', words: [], talks: false };
 
-    // Remember each event's searchable text once
     chapters.forEach(function (c) {
       c.events.forEach(function (ev) {
         total++;
-        ev._text = [ev.title, ev['talk title'], ev.matthew, ev.mark, ev.luke, ev.john].join(' ').toLowerCase();
+        ev._el = document.getElementById(ev._name);
+        ev._text = [ev.title, ev['talk title'], c.title,
+          ev.matthew && 'matthew matt ' + ev.matthew, ev.mark && 'mark ' + ev.mark,
+          ev.luke && 'luke ' + ev.luke, ev.john && 'john ' + ev.john].join(' ').toLowerCase();
       });
     });
 
@@ -230,116 +317,193 @@
       chapters.forEach(function (c) {
         var inChapter = 0;
         c.events.forEach(function (ev) {
-          var el = document.getElementById(ev._name);
           var ok = (!state.type || (ev.type || 'event').toLowerCase() === state.type) &&
             (!state.talks || !!ev.talk) &&
             state.words.every(function (w) { return ev._text.indexOf(w) >= 0; });
-          if (el) el.hidden = !ok;
+          if (ev._el) ev._el.hidden = !ok;
           if (ok) inChapter++;
         });
-        document.getElementById(c.id).hidden = !inChapter;
-        var link = document.querySelector('[data-chapter="' + c.id + '"]');
-        if (link) {
-          link.classList.toggle('empty', !inChapter);
-          link.querySelector('.n').textContent = inChapter;
-        }
+        var sec = document.getElementById(c.id);
+        sec.hidden = !inChapter;
+        $('[data-count]', sec).textContent = inChapter;
+        var link = $('[data-chapter="' + c.id + '"]');
+        if (link) link.classList.toggle('empty', !inChapter);
         shown += inChapter;
       });
-      var filtered = shown !== total;
-      count.textContent = filtered ? 'Showing ' + shown + ' of ' + total + ' events' : total + ' events in ' + chapters.length + ' chapters';
-      document.getElementById('tl-none').hidden = shown > 0;
+      count.textContent = shown === total ? total + ' events in ' + chapters.length + ' chapters' : 'Showing ' + shown + ' of ' + total + ' events';
+      $('#tl-none').hidden = shown > 0;
     }
 
     search.addEventListener('input', function () {
       state.words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
       apply();
     });
-    Array.prototype.forEach.call(chips, function (chip) {
+    chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
         state.type = chip.getAttribute('data-type');
-        Array.prototype.forEach.call(chips, function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
         apply();
       });
     });
     talksOnly.addEventListener('change', function () { state.talks = talksOnly.checked; apply(); });
+    // Press "/" to jump to the search box
+    document.addEventListener('keydown', function (e) {
+      if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); search.focus(); }
+    });
     apply();
   }
 
   // Highlight the chapter being read in the chapter list
   function followChapters() {
     if (!('IntersectionObserver' in window)) return;
-    var links = document.querySelectorAll('#tl-chapters a');
+    var links = $$('#tl-chapters a');
     var obs = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
-        Array.prototype.forEach.call(links, function (a) {
-          a.classList.toggle('current', a.getAttribute('data-chapter') === en.target.id);
+        links.forEach(function (a) {
+          var on = a.getAttribute('data-chapter') === en.target.id;
+          a.classList.toggle('current', on);
+          if (on && a.parentNode.parentNode.scrollWidth > a.parentNode.parentNode.clientWidth) {
+            a.parentNode.parentNode.scrollTo({ left: a.offsetLeft - 20, behavior: reduceMotion ? 'auto' : 'smooth' });
+          }
         });
       });
-    }, { rootMargin: '-80px 0px -70% 0px' });
-    Array.prototype.forEach.call(document.querySelectorAll('.chapter'), function (s) { obs.observe(s); });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    $$('.chapter').forEach(function (s) { obs.observe(s); });
   }
 
-  // ---------- "My pick from recent talks" ----------
+  // ---------- Welcome page ----------
   function buildPicks() {
-    var list = document.getElementById('picks');
-    if (!list) return;
-    var labels = {};
-    list.getAttribute('data-labels').split('|').forEach(function (pair) {
+    var box = $('#picks');
+    if (!box) return;
+    var labels = [];
+    box.getAttribute('data-labels').split('|').forEach(function (pair) {
       var p = pair.split('=');
-      labels[p[0]] = p[1];
+      labels.push({ key: p[0], label: p[1] });
     });
     fetchText('content/home-picks.txt').then(function (text) {
       var f = parseFields(text);
-      list.innerHTML = Object.keys(labels).filter(function (k) { return f[k]; }).map(function (k) {
-        var id = youTubeId(f[k]);
-        var title = f[k + ' title'] || 'Listen to the talk';
-        var thumb = id ? '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">' : '';
-        return '<li>' + extLink(f[k],
-          '<span class="pick-thumb">' + thumb + '<span class="pick-play">' + ICONS.play + '</span></span>' +
-          '<span class="pick-body"><span class="pick-label">' + esc(labels[k]) + '</span>' +
-          '<span class="pick-title">' + esc(title) + '</span>' +
-          '<span class="pick-cta">Listen on YouTube</span></span>',
-          ' class="pick"') + '</li>';
+      var picks = labels.filter(function (l) { return f[l.key]; }).map(function (l) {
+        return { url: f[l.key], id: youTubeId(f[l.key]), label: l.label, title: f[l.key + ' title'] || 'Listen to the talk' };
+      });
+      if (!picks.length) return;
+      var first = picks[0];
+      var video = $('.video', box);
+      var featured = document.createElement('button');
+      featured.type = 'button';
+      featured.className = 'video';
+      featured.setAttribute('aria-label', 'Play: ' + first.title);
+      featured.innerHTML = thumb(first.id) + '<span class="play">' + ICON.play + '</span>' +
+        '<span class="video-caption"><small>' + esc(first.label) + '</small><span>' + esc(first.title) + '</span></span>';
+      featured.addEventListener('click', function () {
+        if (first.id) { embed(featured, first.id, startTime(first.url)); featured.removeAttribute('aria-label'); }
+        else window.open(first.url, '_blank', 'noopener');
+      }, { once: true });
+      video.replaceWith(featured);
+
+      $('.pick-list', box).innerHTML = picks.slice(1).map(function (p) {
+        return '<li>' + extLink(p.url,
+          '<span class="pick-thumb">' + thumb(p.id) + ICON.play + '</span>' +
+          '<span><small>' + esc(p.label) + '</small><span class="t">' + esc(p.title) + '</span></span>',
+          ' class="pick-row" data-play data-title="' + esc(p.title) + '" data-meta="' + esc(p.label) + '"') + '</li>';
       }).join('');
-    }).catch(function () { /* leave the list empty */ });
+      // The smaller talks play in the big player
+      $('.pick-list', box).addEventListener('click', function (e) {
+        var a = e.target.closest('[data-play]');
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        var id = youTubeId(a.href);
+        if (!id) return;
+        e.preventDefault();
+        var big = $('.video', box);
+        big.innerHTML = '';
+        embed(big, id, startTime(a.href));
+        big.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      });
+    }).catch(function () { /* leave it empty */ });
   }
 
-  // ---------- Easter egg: a secret door to the classic site ----------
-  // Two ways in: click the year "2013" at the very bottom of any page,
-  // or type the word "classic" anywhere on the site.
-  function openPortal(href) {
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { location.href = href; return; }
-    var portal = document.createElement('div');
-    portal.className = 'portal';
-    portal.setAttribute('role', 'status');
-    portal.innerHTML = '<p>Stepping back to 2013&hellip;<small>the original allaboutjesus.info</small></p>';
-    document.body.appendChild(portal);
-    setTimeout(function () { location.href = href; }, 1500);
+  function buildJourney() {
+    var list = $('#journey');
+    var stats = $('#stats');
+    if (!list && !stats) return;
+    // First the chapters (quick), then the events for the colours and talk counts.
+    loadTimeline(false).then(function (chapters) {
+      if (list) list.innerHTML = chapters.map(journeyItem).join('');
+      setStat('events', chapters.reduce(function (n, c) { return n + c.events.length; }, 0));
+      setStat('chapters', chapters.length);
+      return loadTimeline(true);
+    }).then(function (chapters) {
+      if (list) list.innerHTML = chapters.map(journeyItem).join('');
+      var talks = 0;
+      chapters.forEach(function (c) { c.events.forEach(function (ev) { if (ev.talk) talks++; }); });
+      setStat('talks', talks);
+    }).catch(function () { /* keep the numbers written in the page */ });
+
+    function setStat(name, value) {
+      var el = stats && $('[data-stat="' + name + '"]', stats);
+      if (el) el.textContent = value;
+    }
   }
 
-  function setUpEasterEgg() {
-    var door = document.querySelector('[data-portal]');
-    if (!door) return;
-    var href = door.getAttribute('href');
-    door.addEventListener('click', function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let "open in new tab" work normally
-      e.preventDefault();
-      openPortal(href);
+  function journeyItem(c) {
+    var n = c.events.length;
+    var talks = 0;
+    var mix = {};
+    c.events.forEach(function (ev) {
+      if (ev.talk) talks++;
+      var t = (ev.type || '').toLowerCase();
+      if (TYPE_COLOURS[t]) mix[t] = (mix[t] || 0) + 1;
+    });
+    var bar = Object.keys(TYPE_COLOURS).filter(function (t) { return mix[t]; }).map(function (t) {
+      return '<i style="width:' + (100 * mix[t] / n).toFixed(1) + '%;background:' + TYPE_COLOURS[t] + '"></i>';
+    }).join('');
+    return '<li><a href="timeline.html#' + c.id + '"><span class="num">' + pad(c.n) + '</span>' +
+      '<h3>' + esc(c.title) + '</h3><span class="meta">' + n + ' events' + (talks ? ' &middot; ' + talks + ' talks' : '') + '</span>' +
+      '<span class="mix" aria-hidden="true">' + bar + '</span></a></li>';
+  }
+
+  // ---------- The time machine (easter egg) ----------
+  // Three ways in: click the year "2013" at the very bottom of any page,
+  // type the word "classic", or visit any page with #time-machine on the end.
+  function travel(href, where) {
+    if (reduceMotion) { location.href = href; return; }
+    var flash = document.createElement('div');
+    flash.className = 'portal';
+    flash.setAttribute('role', 'status');
+    flash.innerHTML = '<span>Travelling to ' + esc(where) + '&hellip;</span>';
+    document.body.appendChild(flash);
+    setTimeout(function () { location.href = href; }, 1150);
+  }
+
+  function setUpTimeMachine() {
+    var machine = $('#time-machine');
+    if (!machine) return;
+    function open() { openDialog(machine); }
+    $$('[data-time-machine]').forEach(function (b) { b.addEventListener('click', open); });
+    $$('[data-travel]', machine).forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        closeDialog(machine);
+        travel(a.getAttribute('href'), a.getAttribute('data-travel'));
+      });
     });
     var typed = '';
     document.addEventListener('keydown', function (e) {
       var t = e.target;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (t && (/INPUT|TEXTAREA|SELECT/.test(t.tagName) || t.isContentEditable)) return;
       if (!e.key || e.key.length !== 1) return;
       typed = (typed + e.key.toLowerCase()).slice(-7);
-      if (typed === 'classic') openPortal(href);
+      if (typed === 'classic' && !machine.open) open();
     });
+    if (location.hash === '#time-machine') open();
   }
 
-  setUpMenu();
+  setUpHeader();
+  setUpReveal();
+  setUpDialogs();
   buildTimeline();
   buildPicks();
-  setUpEasterEgg();
+  buildJourney();
+  setUpTimeMachine();
 })();

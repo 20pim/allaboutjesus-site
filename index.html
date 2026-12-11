@@ -2,137 +2,219 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>allaboutjesus.info – all about Jesus: talks, notes and a timeline of his life</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>allaboutjesus.info — the life, teaching and miracles of Jesus</title>
   <meta name="description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
-  <meta name="theme-color" content="#0a0a0a">
-  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#07070a">
+  <meta property="og:title" content="allaboutjesus.info — the life, teaching and miracles of Jesus">
+  <meta property="og:description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
+  <meta property="og:image" content="assets/images/template/header.jpg">
+  <link rel="icon" href="assets/images/brand/icon.png">
+  <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<!-- The header, menu and footer are the same on every page.
+<!-- The header and footer are the same on every page.
      If you change one of them, change it on every page. -->
 <a class="skip-link" href="#main">Skip to the content</a>
-<header>
-  <div class="masthead">
-    <a href="index.html"><img src="assets/images/template/header.jpg" alt="allaboutjesus.info, home page" width="960" height="230"></a>
-  </div>
-  <nav class="site-nav" aria-label="Main menu">
-    <div class="container nav-inner">
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu
-      </button>
-      <ul class="nav-list" id="nav-list">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info — home" width="474" height="98"></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main menu">
+      <ul class="nav-list">
         <li><a href="index.html" aria-current="page">Welcome</a></li>
         <li><a href="timeline.html">Timeline &amp; Talks</a></li>
         <li><a href="about.html">About Me</a></li>
         <li><a href="contact.html">Contact Me</a></li>
         <li><a href="links.html">Links to Jesus</a></li>
       </ul>
-      <a class="nav-youtube" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg><span>YouTube channel</span></a>
-    </div>
-  </nav>
+      <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>YouTube channel</a>
+    </nav>
+    <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>Watch on YouTube</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><b class="visually-hidden">Menu</b></button>
+  </div>
 </header>
 
 <main id="main">
-<section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">Talks &middot; Notes &middot; Timeline</span>
-      <h1>Jesus did more than be born to die.</h1>
-      <p class="lead">At 30 years old, the learned son of a carpenter stopped his manual work and went on the road for 3 years, teaching about the Kingdom of God and doing extraordinary things.</p>
-      <p>Those 3 years have changed millions of lives. Journey with me as I do 100 talks and short movies on every aspect of his life, teaching and miracles. Whether out of interest, for study, or if seeking a life-changing experience, then join the quest to know all about Jesus.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="timeline.html">Explore the timeline
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-dark" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>
-          Watch the talks on YouTube</a>
-      </div>
+<section class="hero dark" aria-labelledby="hero-title">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true" style="width:900px;height:700px;right:-200px;top:-160px"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Talks &middot; Notes &middot; The four gospels</span>
+    <h1 id="hero-title">Jesus did more than be <em>born to die.</em></h1>
+    <p class="hero-lead">At 30 years old, the learned son of a carpenter stopped his manual work and went on the road for 3 years, teaching about the Kingdom of God and doing extraordinary things.</p>
+    <div class="btn-row">
+      <a class="btn btn-light" href="timeline.html">Begin the journey <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="#talks"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch a talk</a>
     </div>
-    <figure class="hero-figure">
+    <!-- These numbers are counted from the timeline automatically. -->
+    <div class="hero-stats" id="stats">
+      <div><b data-stat="events">279</b><span>Events</span></div>
+      <div><b data-stat="talks">86</b><span>Talks</span></div>
+      <div><b data-stat="chapters">11</b><span>Chapters</span></div>
+      <div><b>4</b><span>Gospels</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<section class="section" aria-label="Introduction">
+  <div class="wrap intro-grid">
+    <div class="intro-text reveal">
+      <span class="eyebrow">Join the quest</span>
+      <p class="big" style="margin-top:24px">Those 3 years have changed millions of lives. Journey with me as I do 100 talks and short movies on every aspect of his life, teaching and miracles.</p>
+      <p>Whether out of interest, for study, or if seeking a life-changing experience, then join the quest to know all about Jesus. Follow the timeline of his life as recorded in the four gospels, open up any of the Bible passages, and listen to the talks and read the notes as they become available.</p>
+      <a class="text-link" href="about.html">About Kevin <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <figure class="painting reveal" data-delay="2">
       <img src="assets/images/welcome/animation.gif" alt="A painting of a woman reaching out to touch the edge of Jesus&rsquo; cloak" width="422" height="323">
+      <figcaption>&ldquo;If I just touch his clothes, I will be healed.&rdquo; &mdash; Mark 5:28</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="picks-heading">
-  <div class="container">
-    <div class="section-head">
+<section class="section dark" id="talks" aria-labelledby="talks-title">
+  <div class="glow" aria-hidden="true" style="width:800px;height:600px;left:-300px;bottom:-300px"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
       <div>
-        <span class="eyebrow">Start here</span>
-        <h2 id="picks-heading">My pick from recent talks</h2>
+        <span class="eyebrow">My pick from recent talks</span>
+        <h2 id="talks-title">Press play, <em>and listen.</em></h2>
       </div>
-      <a href="https://www.youtube.com/@allaboutjesus4433/videos" target="_blank" rel="noopener">See all the talks on YouTube</a>
+      <a class="text-link" href="https://www.youtube.com/@allaboutjesus4433/videos" target="_blank" rel="noopener">See every talk on YouTube <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <!-- The four talks come from content/home-picks.txt -->
-    <ul class="picks" id="picks" data-labels="life event=A Jesus life event|miracle=A miracle of Jesus|parable=A parable of Jesus|latest talk=Latest talk"></ul>
+    <!-- The talks shown here come from content/home-picks.txt -->
+    <div class="talks-grid" id="picks" data-labels="latest talk=Latest talk|life event=A Jesus life event|miracle=A miracle of Jesus|parable=A parable of Jesus">
+      <div class="video" aria-hidden="true"></div>
+      <ul class="pick-list"></ul>
+    </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="section-head">
+<section class="section" aria-labelledby="journey-title">
+  <div class="wrap">
+    <div class="section-head reveal">
       <div>
         <span class="eyebrow">The timeline</span>
-        <h2>The life of Jesus, in order</h2>
+        <h2 id="journey-title">From Bethlehem <em>to the empty tomb.</em></h2>
+      </div>
+      <p>The life of Jesus in eleven chapters, in the order it happened, with every passage from Matthew, Mark, Luke and John.</p>
+    </div>
+    <!-- The chapters are read from content/timeline.txt -->
+    <ol class="journey" id="journey"></ol>
+    <div class="journey-key" aria-label="Colour key">
+      <span><i class="dot dot-parable"></i>Parables</span>
+      <span><i class="dot dot-healing"></i>Healing miracles</span>
+      <span><i class="dot dot-miracle"></i>Other miracles</span>
+      <span><i class="dot dot-saying"></i>Sayings</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" aria-labelledby="how-title" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="how-title" class="visually-hidden">How to use the timeline</h2>
+    <div class="steps">
+      <div class="step reveal"><span class="n">i.</span><h3>Read the passages</h3><p>Every event has up to four scripture links, one for each gospel. Click one and it opens straight at the passage.</p></div>
+      <div class="step reveal" data-delay="1"><span class="n">ii.</span><h3>Listen to the talks</h3><p>Where you see a green Listen button, my talk on that event plays right there on the page.</p></div>
+      <div class="step reveal" data-delay="2"><span class="n">iii.</span><h3>Use the notes</h3><p>The notes I made for each talk, which you may use freely. They are being added and will appear as they are ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--cream-2)" aria-labelledby="quote-title">
+  <div class="wrap quote-grid">
+    <figure class="portrait reveal">
+      <img src="assets/images/about/K1.jpg" alt="Kevin Elliott" width="342" height="257" loading="lazy">
+      <figcaption>Kevin Elliott &middot; Lay preacher and pastor</figcaption>
+    </figure>
+    <div class="reveal" data-delay="1">
+      <h2 id="quote-title" class="visually-hidden">Kevin's challenge</h2>
+      <blockquote class="pull">
+        <p>To provide a web resource for anyone wanting to know more about Jesus, and to give one hundred talks on his life, miracles and parables.</p>
+        <footer>Kevin&rsquo;s challenge, after 30 years of teaching</footer>
+      </blockquote>
+      <div class="btn-row">
+        <a class="btn btn-dark" href="about.html">More about Kevin</a>
+        <a class="btn btn-line" href="contact.html">Invite Kevin to speak</a>
       </div>
     </div>
-    <p class="lead" style="max-width:760px">Follow the life of Jesus as it is recorded in the four gospels, from his birth to his ascension. Every event opens straight into the Bible passages, and many link to my talks, to the notes I made for each talk, and to a few added extras.</p>
-    <div class="features">
-      <div class="card feature">
-        <h3><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5"/></svg></span>Read the passages</h3>
-        <p>Up to four scripture links for each event, one for each gospel, opening the passage on Bible Gateway.</p>
-      </div>
-      <div class="card feature">
-        <h3><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>Listen to the talks</h3>
-        <p>The green Listen buttons take you straight to my YouTube talk on that event.</p>
-      </div>
-      <div class="card feature">
-        <h3><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6"/></svg></span>Use the notes</h3>
-        <p>Notes for each talk, which you may use freely. They are being added now and will appear as they are ready.</p>
-      </div>
-    </div>
-    <div class="cta-band" style="margin-top:32px">
-      <h2>Explore the timeline</h2>
-      <p>Parables, healings, miracles and sayings, all colour-coded and searchable.</p>
-      <a class="btn btn-primary" href="timeline.html">Open the timeline</a>
+  </div>
+</section>
+
+<section class="section dark closing" aria-labelledby="closing-title">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap reveal">
+    <span class="eyebrow">Begin today</span>
+    <h2 id="closing-title">Come and see <em>all about Jesus.</em></h2>
+    <p>Start at the beginning, jump to the parables, or search for a story you love.</p>
+    <div class="btn-row">
+      <a class="btn btn-light" href="timeline.html">Explore the timeline <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">Subscribe on YouTube</a>
     </div>
   </div>
 </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <p class="footer-brand">allaboutjesus.info</p>
-      <p>Talks, notes and a timeline of the life, teaching and miracles of Jesus, by Kevin Elliott.</p>
-    </div>
-    <nav aria-label="Footer menu">
-      <h2>Explore</h2>
-      <ul>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info" width="474" height="98" loading="lazy">
+        <p>A journey through the life, teaching and miracles of Jesus, with talks, notes and a timeline from all four gospels. By Kevin Elliott.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2>Explore</h2>
+        <ul>
           <li><a href="index.html">Welcome</a></li>
           <li><a href="timeline.html">Timeline &amp; Talks</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="contact.html">Contact Me</a></li>
           <li><a href="links.html">Links to Jesus</a></li>
-      </ul>
-    </nav>
-    <div>
-      <h2>Watch</h2>
-      <ul>
-        <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
-      </ul>
+        </ul>
+      </nav>
+      <div>
+        <h2>Watch &amp; read</h2>
+        <ul>
+          <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
+          <li><a href="timeline.html">Every talk, in order</a></li>
+          <li><a href="https://www.biblegateway.com/versions/New-International-Version-NIV-Bible/" target="_blank" rel="noopener">The Bible (NIV)</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-  <div class="footer-base">
-    <div class="container">
-      <!-- The year below is a secret door to the old (classic) website. -->
-      Copyright &copy; <a class="since" href="classic/index.html" title="Step back in time" data-portal>2013</a>&ndash;present Kevin Elliott. All rights reserved.
+    <div class="footer-base">
+      <span>&copy; Kevin Elliott. All rights reserved.</span>
+      <!-- "Since 2013" is a secret door to the earlier versions of the website (the time machine). -->
+      <span>Sharing the good news since <button class="since" type="button" data-time-machine title="Step back in time">2013</button></span>
     </div>
   </div>
 </footer>
+
+<!-- The time machine: a hidden way to visit the earlier versions of the website. -->
+<dialog class="machine" id="time-machine" aria-labelledby="tm-title">
+  <div class="glow" aria-hidden="true"></div>
+  <button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="machine-inner">
+    <span class="eyebrow">You found the time machine</span>
+    <h2 id="tm-title">Step back <em>in time</em></h2>
+    <p>Compare this website with the ones that came before it. Each one keeps working with the same talks, and has a button to bring you back.</p>
+    <ul class="eras">
+      <li><a class="era" href="classic/index.html" data-travel="2013">
+        <span class="shot"><img src="assets/images/brand/era-2013.jpg" alt="" loading="lazy"></span>
+        <span class="year">2013</span><b>The original</b><span class="d">The first allaboutjesus.info, as it looked until 2024.</span></a></li>
+      <li><a class="era" href="first-redesign/index.html" data-travel="the first redesign">
+        <span class="shot"><img src="assets/images/brand/era-first-redesign.jpg" alt="" loading="lazy"></span>
+        <span class="year">2026</span><b>The first redesign</b><span class="d">The first modern version, made in December 2026.</span></a></li>
+      <li><a class="era here" href="index.html" aria-current="page" data-close>
+        <span class="shot"><img src="assets/images/brand/era-today.jpg" alt="" loading="lazy"></span>
+        <span class="year">Today</span><b>This website</b><span class="d">The current design.</span></a></li>
+    </ul>
+  </div>
+</dialog>
+
 <script src="assets/js/site.js"></script>
 </body>
 </html>
