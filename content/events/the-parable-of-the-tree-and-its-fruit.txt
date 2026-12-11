@@ -1,0 +1,11 @@
+title: The Parable of the tree and it's fruit
+type: parable
+matthew: 5:15-20
+mark:
+luke: 6:43-45
+john:
+talk: https://www.youtube.com/watch?v=0LnypnVCv3E&feature=youtu.be
+talk title: Parable of the Tree and its Fruit
+notes: coming soon
+old notes file: Notes - The Tree and its Fruit.pdf
+link:

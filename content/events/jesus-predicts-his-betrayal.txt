@@ -1,0 +1,9 @@
+title: Jesus predicts his betrayal
+type: event
+matthew: 26:21-25
+mark: 14:18-21
+luke: 22:21-23
+john: 13:21-26
+talk:
+notes:
+link:

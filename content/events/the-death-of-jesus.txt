@@ -1,0 +1,11 @@
+title: The death of Jesus
+type: event
+matthew: 27:45-56
+mark: 15:33-41
+luke: 23:44-49
+john: 19:28-37
+talk: https://www.youtube.com/watch?v=6HHIaM8EuHk
+talk title: Jesus said It Is Finished
+notes: coming soon
+old notes file: Notes-Jesus said It is finished.pdf
+link:

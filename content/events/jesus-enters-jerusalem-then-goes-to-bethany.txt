@@ -1,0 +1,9 @@
+title: Jesus enters Jerusalem then goes to Bethany
+type: event
+matthew:
+mark: 11:11
+luke:
+john:
+talk:
+notes:
+link:

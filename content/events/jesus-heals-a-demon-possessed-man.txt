@@ -1,0 +1,9 @@
+title: Jesus heals a demon-possessed man
+type: healing
+matthew: 12:22-23
+mark: 3:20-22
+luke:
+john:
+talk:
+notes:
+link:

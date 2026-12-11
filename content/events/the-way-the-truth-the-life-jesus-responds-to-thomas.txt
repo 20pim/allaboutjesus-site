@@ -1,0 +1,9 @@
+title: The Way, the truth & the life. (Jesus responds to Thomas)
+type: event
+matthew:
+mark:
+luke:
+john: 14:5-7
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus heals many in the temple
+type: healing
+matthew: 21:14
+mark:
+luke:
+john:
+talk:
+notes:
+link:

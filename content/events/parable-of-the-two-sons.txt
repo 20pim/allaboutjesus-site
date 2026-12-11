@@ -1,0 +1,11 @@
+title: Parable of the two sons
+type: parable
+matthew: 21:28-32
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=VG-A53jPo_4
+talk title: The Parable of the Two Sons
+notes: coming soon
+old notes file: Notes - The Parable of two sons.pdf
+link:

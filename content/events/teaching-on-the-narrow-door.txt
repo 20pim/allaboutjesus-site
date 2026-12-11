@@ -1,0 +1,9 @@
+title: Teaching on the Narrow Door
+type: event
+matthew:
+mark:
+luke: 13:23-30
+john:
+talk:
+notes:
+link:

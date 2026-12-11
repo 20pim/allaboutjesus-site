@@ -1,0 +1,9 @@
+title: Disciples question Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 4:27-38
+talk:
+notes:
+link:

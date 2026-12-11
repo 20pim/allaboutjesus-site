@@ -1,0 +1,12 @@
+title: Jesus calms a stormy sea
+type: miracle
+matthew: 8:23-27
+mark: 4:36-41
+luke: 8:23-25
+john:
+talk: https://www.youtube.com/watch?v=sDRBZ_n-2wg
+talk title: Jesus calms the storm
+notes: coming soon
+old notes file: Notes - Jesus calms the storm.pdf
+link: https://www.youtube.com/watch?v=OEJc13HBjhE&feature=c4-overview-vl&list=PLk1F-6UoB5ao5a1pEvHTuEnfjxGMgmoWw
+link title: Perfect Storm: Link Video for talk on Jesus Calms the Storm

@@ -1,0 +1,11 @@
+title: Parable of the rich man and Lazarus
+type: parable
+matthew:
+mark:
+luke: 16:19-31
+john:
+talk: https://www.youtube.com/watch?v=putoWrwrJy8
+talk title: Parable of Lazarus and the Rich Man
+notes: coming soon
+old notes file: Notes - Lazarus and the Rich Man.pdf
+link:

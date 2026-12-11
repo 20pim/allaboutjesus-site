@@ -1,0 +1,11 @@
+title: Jesus explains things that make a person unclean
+type: event
+matthew: 15:12-20
+mark: 7:17-23
+luke:
+john:
+talk: https://www.youtube.com/watch?v=QUMbRhrk04M
+talk title: Jesus opposes the purity laws Mark 7:1-23
+notes: coming soon
+old notes file: 85 Notes - Jesus opposes the purity laws.pdf
+link:

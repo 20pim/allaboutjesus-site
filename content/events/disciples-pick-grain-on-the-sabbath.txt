@@ -1,0 +1,11 @@
+title: Disciples pick grain on the Sabbath
+type: event
+matthew: 12:1-8
+mark: 2:23-28
+luke: 6:1-5
+john:
+talk: https://www.youtube.com/watch?v=Bjm-iA3Map0
+talk title: Jesus, David and the Sabbath
+notes: coming soon
+old notes file: Notes - Jesus, David and the Sabbath.pdf
+link:

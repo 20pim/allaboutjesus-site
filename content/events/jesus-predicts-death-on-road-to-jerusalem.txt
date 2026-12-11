@@ -1,0 +1,9 @@
+title: Jesus predicts death on road to Jerusalem
+type: event
+matthew: 20:17-19
+mark: 10:32-34
+luke: 18:31-34
+john:
+talk:
+notes:
+link:

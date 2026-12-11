@@ -1,0 +1,11 @@
+title: Luke summarizes the 40 day appearances
+type: event
+matthew:
+mark:
+luke: Acts 1:4-11
+john:
+talk: https://www.youtube.com/watch?v=y9dAgTSYQ6o
+talk title: Jesus said You will be my witness  Acts 1:8
+notes: coming soon
+old notes file: 83 Notes - You will be my witnesses.pdf
+link:

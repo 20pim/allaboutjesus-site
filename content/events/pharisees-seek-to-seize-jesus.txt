@@ -1,0 +1,9 @@
+title: Pharisees seek to seize Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 7:32-37
+talk:
+notes:
+link:

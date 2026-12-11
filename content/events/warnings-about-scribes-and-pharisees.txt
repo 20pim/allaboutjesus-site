@@ -1,0 +1,9 @@
+title: Warnings about Scribes and Pharisees
+type: event
+matthew: 23:1-39
+mark: 12:38-40
+luke: 20:45-47
+john:
+talk:
+notes:
+link:

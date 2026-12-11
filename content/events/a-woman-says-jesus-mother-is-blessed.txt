@@ -1,0 +1,9 @@
+title: A woman says Jesus mother is blessed
+type: event
+matthew:
+mark:
+luke: 11:27-28
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Disciples baptize many in Judea
+type: event
+matthew:
+mark:
+luke:
+john: 3:22-24
+talk:
+notes:
+link:

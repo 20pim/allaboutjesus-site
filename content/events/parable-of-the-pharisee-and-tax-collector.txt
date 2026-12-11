@@ -1,0 +1,11 @@
+title: Parable of the Pharisee and tax collector
+type: parable
+matthew:
+mark:
+luke: 18:9-14
+john:
+talk: https://www.youtube.com/watch?v=ZxIDAxU4Mno
+talk title: Parable of the Pharisee & the Tax Collector
+notes: coming soon
+old notes file: Notes - The Parable of the Pharisee and the Tax Collector.pdf
+link:

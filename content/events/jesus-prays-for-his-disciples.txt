@@ -1,0 +1,9 @@
+title: Jesus prays for his disciples
+type: event
+matthew:
+mark:
+luke:
+john: 17:1-26
+talk:
+notes:
+link:

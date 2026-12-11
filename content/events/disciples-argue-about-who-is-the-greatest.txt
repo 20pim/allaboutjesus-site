@@ -1,0 +1,9 @@
+title: Disciples argue about who is the greatest
+type: event
+matthew: 18:1-6
+mark: 9:33-37
+luke: 9:46-48
+john:
+talk:
+notes:
+link:

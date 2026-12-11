@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Me</title>
+  <meta name="keywords" content="allaboutjesus, all about jesus">
+  <meta name="description" content="allaboutjesus.info is fresh new way to find out all about Jesus, with audio talks, notes, and a timeline of his life.">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<!-- This page shares its header, menu and footer with the other pages.
+     If you change one of those, change it on every page. -->
+<div id="page-glare"></div>
+<div class="sheet">
+  <div class="header"><a href="index.html"><span class="visually-hidden">allaboutjesus.info</span></a></div>
+  <nav class="nav">
+    <ul>
+        <li><a href="index.html">Welcome</a></li>
+        <li class="separator"></li>
+        <li><a href="timeline.html">Timeline &amp; Talks</a></li>
+        <li class="separator"></li>
+        <li><a href="about.html">About Me</a></li>
+        <li class="separator"></li>
+        <li><a class="active" href="contact.html">Contact Me</a></li>
+        <li class="separator"></li>
+        <li><a href="links.html">Links to Jesus</a></li>
+    </ul>
+  </nav>
+  <div class="content">
+    <div class="contact">
+      <p class="placeholder-note"><strong>Placeholder:</strong> this form is shown as it looked on the old site, but it is not connected yet, so it cannot send messages. A way to receive messages will be chosen later.</p>
+      <p>All boxes marked with a <span class="required">*</span> are required</p>
+      <form onsubmit="return false;">
+        <fieldset>
+          <legend>Your Enquiry</legend>
+          <p><label for="nature">Please tell us the nature of your enquiry</label>
+            <select id="nature" disabled>
+              <option>Please Select</option>
+              <option>General Enquiry</option>
+              <option>Enquiry to Preach at our church</option>
+            </select></p>
+        </fieldset>
+        <fieldset>
+          <legend>Your Details</legend>
+          <p><label for="name">Your Name</label> <input id="name" type="text" disabled> <span class="required">*</span></p>
+          <p><label for="email">Email Address</label> <input id="email" type="text" disabled> <span class="required">*</span></p>
+        </fieldset>
+        <fieldset>
+          <legend>Preaching Enquiry</legend>
+          <p><label for="position">What is your position within the church</label>
+            <select id="position" disabled>
+              <option>Church Member</option>
+              <option>Member of the Leadership Team</option>
+              <option>Minister</option>
+            </select></p>
+          <p><label for="church">Your Church Name or Gathering</label> <input id="church" type="text" disabled> <span class="required">*</span></p>
+          <p><label for="town">Town / City</label> <input id="town" type="text" disabled> <span class="required">*</span></p>
+          <p><label for="pmessage">Your Message</label> <textarea id="pmessage" cols="20" rows="5" disabled></textarea></p>
+        </fieldset>
+        <fieldset>
+          <legend>Your Message</legend>
+          <p><label for="subject">Message Subject</label> <input id="subject" type="text" disabled> <span class="required">*</span></p>
+          <p><label for="message">Your Message Details</label> <textarea id="message" cols="20" rows="5" disabled></textarea> <span class="required">*</span></p>
+        </fieldset>
+        <button type="reset" disabled>Reset Form</button>
+        <button type="submit" disabled>Send</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer">Copyright &copy; 2013. All Rights Reserved.</div>
+</div>
+</body>
+</html>

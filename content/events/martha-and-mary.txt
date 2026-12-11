@@ -1,0 +1,11 @@
+title: Martha and Mary
+type: event
+matthew:
+mark:
+luke: 10:38-42
+john:
+talk: https://www.youtube.com/watch?v=Fm8tISbBXa4
+talk title: Jesus Martha and Mary
+notes: coming soon
+old notes file: Notes - Jesus Martha and Mary.pdf
+link:

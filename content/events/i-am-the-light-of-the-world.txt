@@ -1,0 +1,11 @@
+title: I am the Light of the world
+type: saying
+matthew:
+mark:
+luke:
+john: 8:12-20
+talk: https://www.youtube.com/watch?v=9-Nw1tcDiGI
+talk title: Jesus said - I am the Light of the World
+notes: coming soon
+old notes file: Notes - Light of the World.pdf
+link:

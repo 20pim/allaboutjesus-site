@@ -1,0 +1,9 @@
+title: Authority challenged in the Temple
+type: event
+matthew: 21:23-27
+mark: 11:27-33
+luke: 20:1-8
+john:
+talk:
+notes:
+link:

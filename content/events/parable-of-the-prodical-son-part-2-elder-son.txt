@@ -1,0 +1,11 @@
+title: Parable of the Prodical Son (Part 2: Elder Son)
+type: parable
+matthew:
+mark:
+luke: 15:25-32
+john:
+talk: https://www.youtube.com/watch?v=YNM6K5KP5Rs&t=14s
+talk title: Parable of the Lost Sons (Part 2 - The Prodigals older brother)
+notes: coming soon
+old notes file: Notes - The elder son.pdf
+link:

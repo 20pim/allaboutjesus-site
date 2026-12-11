@@ -1,0 +1,9 @@
+title: Seventy sent out and return
+type: event
+matthew:
+mark:
+luke: 10:1-20
+john:
+talk:
+notes:
+link:

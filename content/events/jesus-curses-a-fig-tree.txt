@@ -1,0 +1,11 @@
+title: Jesus curses a fig tree
+type: miracle
+matthew: 21:18-22
+mark: 11:12-14 11:20-26
+luke:
+john:
+talk: http://www.youtube.com/watch?v=RO0QABZtJmg&feature=youtu.be
+talk title: Jesus curses the fig tree
+notes: coming soon
+old notes file: Notes - Jesus curses a fig tree.pdf
+link:

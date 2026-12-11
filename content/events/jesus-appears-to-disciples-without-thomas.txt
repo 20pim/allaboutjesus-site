@@ -1,0 +1,9 @@
+title: Jesus appears to disciples without Thomas
+type: event
+matthew:
+mark:
+luke: 24:36-46
+john: 20:19-24
+talk:
+notes:
+link:

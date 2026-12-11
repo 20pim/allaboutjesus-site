@@ -1,0 +1,9 @@
+title: Jesus ascends into Heaven
+type: event
+matthew:
+mark: 16:19-20
+luke: 24:50-53
+john:
+talk:
+notes:
+link:

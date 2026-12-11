@@ -1,0 +1,9 @@
+title: The Greatest Commandment
+type: event
+matthew: 22:34-40
+mark: 12:28-34
+luke:
+john:
+talk:
+notes:
+link:

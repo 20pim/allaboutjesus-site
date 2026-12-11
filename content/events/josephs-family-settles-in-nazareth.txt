@@ -1,0 +1,9 @@
+title: Joseph's family settles in Nazareth
+type: event
+matthew: 2:19-23
+mark:
+luke: 2:39
+john:
+talk:
+notes:
+link:

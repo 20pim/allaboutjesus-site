@@ -1,0 +1,9 @@
+title: Jesus feeds 5,000
+type: miracle
+matthew: 14:13-21
+mark: 6:30-44
+luke: 9:10-17
+john: 6:3-14
+talk:
+notes:
+link:

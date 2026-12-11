@@ -1,0 +1,9 @@
+title: Jesus on understanding time
+type: event
+matthew: 16:2-3
+mark:
+luke: 12:54-56
+john:
+talk:
+notes:
+link:

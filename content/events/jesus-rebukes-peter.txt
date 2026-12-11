@@ -1,0 +1,9 @@
+title: Jesus rebukes Peter
+type: event
+matthew: 16:21-28
+mark: 8:31-9:1
+luke: 9:18-27
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus heals a deaf man
+type: healing
+matthew:
+mark: 7:31-37
+luke:
+john:
+talk:
+notes:
+link:

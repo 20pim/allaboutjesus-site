@@ -1,0 +1,9 @@
+title: Fishermen called to be disciples
+type: event
+matthew: 4:18-22
+mark: 1:16-20
+luke:
+john:
+talk:
+notes:
+link:

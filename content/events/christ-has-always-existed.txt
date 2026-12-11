@@ -1,0 +1,11 @@
+title: Christ has always existed
+type: event
+matthew:
+mark:
+luke:
+john: 1:1-18
+talk: https://www.youtube.com/watch?v=bT0It82i-Jw&t=203s
+talk title: Jesus is God (and always existed) - John 1
+notes: coming soon
+old notes file: Notes - Jesus always existed.pdf
+link:

@@ -1,0 +1,9 @@
+title: Jesus weeps for Jerusalem
+type: event
+matthew:
+mark:
+luke: 19:41-44
+john:
+talk:
+notes:
+link:

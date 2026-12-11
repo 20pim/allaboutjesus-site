@@ -1,0 +1,11 @@
+title: Jesus comforts the disciples
+type: saying
+matthew:
+mark:
+luke:
+john: 14:1-4
+talk: https://www.youtube.com/watch?v=GhAdG6ak_-Q
+talk title: Jesus said I go and prepare a place for you
+notes: coming soon
+old notes file: Notes-I go to prepare a place for you.pdf
+link:

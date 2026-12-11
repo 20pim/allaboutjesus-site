@@ -1,0 +1,9 @@
+title: Blind man cured in Bethsaida
+type: event
+matthew:
+mark: 8:22-26
+luke:
+john:
+talk:
+notes:
+link:

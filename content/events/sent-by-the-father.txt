@@ -1,0 +1,9 @@
+title: Sent by the Father
+type: event
+matthew:
+mark:
+luke:
+john: 8:21-30
+talk:
+notes:
+link:

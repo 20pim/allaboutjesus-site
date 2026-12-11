@@ -1,0 +1,9 @@
+title: Jesus on settling with your opponent
+type: event
+matthew: 5:25-26
+mark:
+luke: 12:57-59
+john:
+talk:
+notes:
+link:

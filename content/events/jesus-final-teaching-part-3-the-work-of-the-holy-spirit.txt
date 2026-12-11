@@ -1,0 +1,11 @@
+title: Jesus final teaching Part 3 The Work of the Holy Spirit
+type: event
+matthew:
+mark:
+luke:
+john: 16:5-15
+talk: https://www.youtube.com/watch?v=IO8A889TIfg
+talk title: Jesus said All that God has is mine ! (How Big is Jesus?)
+notes: coming soon
+old notes file: 86 Notes - How big is Jesus.pdf
+link:

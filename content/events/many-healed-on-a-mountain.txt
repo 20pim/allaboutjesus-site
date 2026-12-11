@@ -1,0 +1,11 @@
+title: Many healed on a mountain
+type: healing
+matthew: 15:29-31
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=oLiraj_honk
+talk title: Jesus heals the sick in the Decapolis
+notes: coming soon
+old notes file: 84 Notes - Jesus heals in the Decapolis.pdf
+link:

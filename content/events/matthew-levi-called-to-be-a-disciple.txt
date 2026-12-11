@@ -1,0 +1,9 @@
+title: Matthew (Levi) called to be a disciple
+type: event
+matthew: 9:9
+mark: 2:13-14
+luke: 5:27-28
+john:
+talk:
+notes:
+link:

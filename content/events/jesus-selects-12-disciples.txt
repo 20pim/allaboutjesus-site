@@ -1,0 +1,9 @@
+title: Jesus selects 12 disciples
+type: event
+matthew:
+mark: 3:13-19
+luke: 6:12-16
+john:
+talk:
+notes:
+link:

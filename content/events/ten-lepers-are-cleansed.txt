@@ -1,0 +1,9 @@
+title: Ten lepers are cleansed
+type: healing
+matthew:
+mark:
+luke: 17:11-19
+john:
+talk:
+notes:
+link:

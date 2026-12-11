@@ -1,0 +1,9 @@
+title: Greeks seek Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 12:20-22
+talk:
+notes:
+link:

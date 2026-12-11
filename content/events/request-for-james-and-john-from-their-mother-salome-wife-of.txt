@@ -1,0 +1,9 @@
+title: Request for James and John from their mother Salome wife of Zebedee.
+type: event
+matthew: 20:20-24
+mark: 10:35-41
+luke:
+john:
+talk:
+notes:
+link:

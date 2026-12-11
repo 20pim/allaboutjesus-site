@@ -1,0 +1,9 @@
+title: Parable of the Net
+type: parable
+matthew: 13:47-50
+mark:
+luke:
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus descends and heals the multitude
+type: event
+matthew:
+mark:
+luke: 6:17-19
+john:
+talk:
+notes:
+link:

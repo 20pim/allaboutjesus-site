@@ -1,0 +1,9 @@
+title: Jesus warns against hypocrisy
+type: event
+matthew: 10:26-27
+mark:
+luke: 12:1-3
+john:
+talk:
+notes:
+link:

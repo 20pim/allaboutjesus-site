@@ -1,0 +1,11 @@
+title: Wise men visit & escape to Egypt
+type: event
+matthew: 2:1-15
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=UO3UewL69V0
+talk title: Jesus & his mother Mary
+notes: coming soon
+old notes file: Notes - Jesus and his mother Mary.pdf
+link:

@@ -1,0 +1,11 @@
+title: Man healed at pools of Bethesda
+type: healing
+matthew:
+mark:
+luke:
+john: 5:1-15
+talk: https://www.youtube.com/watch?v=jSa5A3OL8tE&feature=youtu.be
+talk title: Jesus heals at the Pool of Bethesda
+notes: coming soon
+old notes file: Notes - Jesus heals a paralysed man (Bethesday Pool).pdf
+link:

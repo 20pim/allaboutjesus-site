@@ -1,0 +1,11 @@
+title: Parable of the Soils (or Sower)
+type: parable
+matthew: 13:1-9 13:18-23
+mark: 4:1-9 4:13-20
+luke: 8:4-8 8:11-15
+john:
+talk: https://www.youtube.com/watch?v=nD7r_f7Wjvs
+talk title: The Parable of the Sower
+notes: coming soon
+old notes file: Notes - The Parable of the soils.pdf
+link:

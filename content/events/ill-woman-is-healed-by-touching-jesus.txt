@@ -1,0 +1,11 @@
+title: Ill woman is healed by touching Jesus
+type: healing
+matthew: 9:18-22
+mark: 5:21-34
+luke: 8:40-48
+john:
+talk: https://www.youtube.com/watch?v=bYs8UqGh_oc
+talk title: Jesus heals a bleeding lady
+notes: coming soon
+old notes file: 78 Notes - Jesus heals a bleeding lady.pdf
+link:

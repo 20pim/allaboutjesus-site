@@ -1,0 +1,9 @@
+title: Brothers advise Jesus to go to Judea
+type: event
+matthew:
+mark:
+luke:
+john: 7:2-9
+talk:
+notes:
+link:

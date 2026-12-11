@@ -1,0 +1,9 @@
+title: John's testimony about Christ
+type: event
+matthew:
+mark:
+luke:
+john: 1:19-28
+talk:
+notes:
+link:

@@ -1,0 +1,11 @@
+title: Rich young ruler
+type: event
+matthew: 19:16-26
+mark: 10:17-27
+luke: 18:18-27
+john:
+talk: http://www.youtube.com/watch?v=fMrKx97dEPA
+talk title: Jesus and the Rich Young Ruler
+notes: coming soon
+old notes file: Notes - Jesus and the Rich Young Ruler.pdf
+link:

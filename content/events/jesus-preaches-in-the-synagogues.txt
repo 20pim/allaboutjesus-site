@@ -1,0 +1,9 @@
+title: Jesus preaches in the Synagogues
+type: event
+matthew: 4:23-25
+mark: 1:39
+luke: 4:44
+john:
+talk:
+notes:
+link:

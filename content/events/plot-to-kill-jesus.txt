@@ -1,0 +1,9 @@
+title: Plot to kill Jesus
+type: event
+matthew: 26:3-5
+mark: 14:1-2
+luke: 22:1-2
+john: 11:53-57
+talk:
+notes:
+link:

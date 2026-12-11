@@ -1,0 +1,9 @@
+title: The yeast of the Pharisees
+type: event
+matthew: 16:5-12
+mark: 8:13-21
+luke:
+john:
+talk:
+notes:
+link:

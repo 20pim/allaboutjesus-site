@@ -1,0 +1,11 @@
+title: Jesus preaches in Nazareth
+type: event
+matthew:
+mark:
+luke: 4:14-30
+john:
+talk: https://www.youtube.com/watch?v=wDoq_X2tEsc
+talk title: Jesus is lynched in Nazareth
+notes: coming soon
+old notes file: Notes - Jesus is lynched in Nazareth.pdf
+link:

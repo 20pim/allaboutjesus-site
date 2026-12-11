@@ -1,0 +1,9 @@
+title: Fellowship in the upper room
+type: event
+matthew: 26:20
+mark: 14:17
+luke: 22:14
+john:
+talk:
+notes:
+link:

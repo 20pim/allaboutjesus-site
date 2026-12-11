@@ -1,0 +1,11 @@
+title: Jesus on the road to Emmaus
+type: event
+matthew:
+mark: 16:12-13
+luke: 24:13-32
+john:
+talk: https://www.youtube.com/watch?v=c_qPwH5NVXs
+talk title: Jesus on the Road to Emmaus ( your journey of transformation)
+notes: coming soon
+old notes file: 79 Notes - Jesus on the Road to Emmaus.pdf
+link:

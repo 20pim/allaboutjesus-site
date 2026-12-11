@@ -1,0 +1,6 @@
+# "My Pick From Recent Talks" on the Welcome page.
+# Put one YouTube link after each label. Each one gets a green Listen button.
+life event: https://www.youtube.com/watch?v=PUykgUyCfpw&t=228s
+miracle: https://www.youtube.com/watch?v=IjGMWuDDUa0&feature=youtu.be
+parable: https://www.youtube.com/watch?v=adz0C7O1Q2s&t=1s
+latest talk: https://www.youtube.com/watch?v=IYNr5mFNA2k&feature=youtu.be

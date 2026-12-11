@@ -1,0 +1,9 @@
+title: The Purpose and use of Parables explained
+type: parable
+matthew: 13:10-16 13:34-35 13:51-52
+mark: 4:10-12
+luke: 8:9-10
+john:
+talk:
+notes:
+link:

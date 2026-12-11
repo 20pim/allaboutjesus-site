@@ -1,0 +1,9 @@
+title: Healings in Gennesaret
+type: healing
+matthew: 14:34-36
+mark: 6:53-56
+luke:
+john:
+talk:
+notes:
+link:

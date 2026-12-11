@@ -1,0 +1,9 @@
+title: The widow's small coins
+type: event
+matthew:
+mark: 12:41-44
+luke: 21:1-4
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus heals in a Pharisee's house on the Sabbath
+type: event
+matthew:
+mark:
+luke: 14:1-6
+john:
+talk:
+notes:
+link:

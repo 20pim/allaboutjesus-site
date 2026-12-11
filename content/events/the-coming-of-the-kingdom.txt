@@ -1,0 +1,9 @@
+title: The coming of the Kingdom
+type: event
+matthew:
+mark:
+luke: 17:21-37
+john:
+talk:
+notes:
+link:

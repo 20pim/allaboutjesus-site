@@ -1,0 +1,9 @@
+title: Parable of the Good Shepherd
+type: parable
+matthew:
+mark:
+luke:
+john: 10:1-21
+talk:
+notes:
+link:

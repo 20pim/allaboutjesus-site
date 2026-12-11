@@ -1,0 +1,9 @@
+title: Mary anoints Jesus at Bethany
+type: event
+matthew:
+mark:
+luke:
+john: 12:2-8
+talk:
+notes:
+link:

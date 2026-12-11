@@ -1,0 +1,9 @@
+title: Dispute about the greatest disciple
+type: event
+matthew:
+mark:
+luke: 22:24-30
+john:
+talk:
+notes:
+link:

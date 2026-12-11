@@ -1,0 +1,11 @@
+title: Adulterous woman brought to Jesus
+type: event
+matthew:
+mark:
+luke:
+john: 8:1-11
+talk: http://www.youtube.com/watch?v=qTgOyvBOEvg
+talk title: Jesus and the woman taken in adultery
+notes: coming soon
+old notes file: Notes - Jesus and woman caught in adultery.pdf
+link:

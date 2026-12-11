@@ -1,0 +1,9 @@
+title: John's second testimony
+type: event
+matthew:
+mark:
+luke:
+john: 21:24-25
+talk:
+notes:
+link:

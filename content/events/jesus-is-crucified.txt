@@ -1,0 +1,9 @@
+title: Jesus is crucified
+type: event
+matthew: 27:33-34
+mark: 15:22-32
+luke: 23:32-43
+john: 19:17-27
+talk:
+notes:
+link:

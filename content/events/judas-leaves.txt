@@ -1,0 +1,9 @@
+title: Judas leaves
+type: event
+matthew:
+mark:
+luke:
+john: 13:27-30
+talk:
+notes:
+link:

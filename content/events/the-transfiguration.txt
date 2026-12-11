@@ -1,0 +1,9 @@
+title: The Transfiguration
+type: event
+matthew: 17:1-13
+mark: 9:2-13
+luke: 9:28-36
+john:
+talk:
+notes:
+link:

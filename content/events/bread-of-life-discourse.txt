@@ -1,0 +1,11 @@
+title: Bread of Life discourse
+type: event
+matthew:
+mark:
+luke:
+john: 6:22-7:1
+talk: https://www.youtube.com/watch?v=Nxgnb7yHzpg
+talk title: Jesus said I am the Bread of Life
+notes: coming soon
+old notes file: Notes - The Bread of Life.pdf
+link:

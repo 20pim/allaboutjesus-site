@@ -1,0 +1,9 @@
+title: Jesus final teaching Part 1 the Real Vine
+type: event
+matthew:
+mark:
+luke:
+john: 15:1-17
+talk:
+notes:
+link:

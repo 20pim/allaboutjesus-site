@@ -1,0 +1,9 @@
+title: Parable of the Yeast
+type: parable
+matthew: 13:33
+mark:
+luke: 13:20-21
+john:
+talk:
+notes:
+link:

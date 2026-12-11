@@ -1,0 +1,9 @@
+title: Jewish leaders seek to destroy Jesus
+type: event
+matthew: 21:15-16
+mark: 11:18
+luke: 19:47-48
+john:
+talk:
+notes:
+link:

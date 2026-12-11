@@ -1,0 +1,11 @@
+title: Widow of Nain's son is raised
+type: healing
+matthew:
+mark:
+luke: 7:11-17
+john:
+talk: https://www.youtube.com/watch?v=i4o86AAw94I
+talk title: Jesus and the widow at Nain
+notes: coming soon
+old notes file: Notes - Jesus and the Widow at Nain.pdf
+link:

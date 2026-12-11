@@ -1,0 +1,12 @@
+title: Jesus dines with Simon the Pharisee
+type: event
+matthew:
+mark:
+luke: 7:36-50
+john:
+talk: https://www.youtube.com/watch?v=PaFPtD1YFNw
+talk title: Jesus, the Pharisee and the Prostitute
+notes: coming soon
+old notes file: Notes - Jesus, the Pharisee and the Prostitute.pdf
+link: https://www.youtube.com/watch?v=pffHHmEbBnI
+link title: Matt Redman - Holy : Faces of Jesus

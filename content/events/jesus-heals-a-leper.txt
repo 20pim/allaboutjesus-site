@@ -1,0 +1,9 @@
+title: Jesus heals a leper
+type: healing
+matthew: 8:2-4
+mark: 1:40-45
+luke: 5:12-16
+john:
+talk:
+notes:
+link:

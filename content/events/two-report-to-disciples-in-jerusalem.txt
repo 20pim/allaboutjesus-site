@@ -1,0 +1,9 @@
+title: Two report to disciples in Jerusalem
+type: event
+matthew:
+mark:
+luke: 24:33-35
+john:
+talk:
+notes:
+link:

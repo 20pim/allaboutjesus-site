@@ -1,0 +1,9 @@
+title: The temple will be destroyed
+type: event
+matthew: 24:1-2
+mark: 13:1-2
+luke: 21:5-6
+john:
+talk:
+notes:
+link:

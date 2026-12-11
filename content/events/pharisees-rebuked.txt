@@ -1,0 +1,9 @@
+title: Pharisees rebuked
+type: event
+matthew: 12:24-37
+mark: 3:22-30
+luke:
+john:
+talk:
+notes:
+link:

@@ -1,0 +1,9 @@
+title: Jesus rebukes undelieving towns
+type: event
+matthew: 11:20-24
+mark:
+luke:
+john:
+talk:
+notes:
+link:

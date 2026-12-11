@@ -1,0 +1,12 @@
+title: Parable of the Pearl
+type: parable
+matthew: 13:45-46
+mark:
+luke:
+john:
+talk: https://www.youtube.com/watch?v=-CTJmr18Ups
+talk title: Parable of the Pearl
+notes: coming soon
+old notes file: Notes - The Pearl of Great Price.pdf
+link: https://www.youtube.com/watch?v=9dKNaQwhM-I
+link title: Making of the Pearl - link video for talk on Parable of the Pearl

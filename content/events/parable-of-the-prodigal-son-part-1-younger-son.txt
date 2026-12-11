@@ -1,0 +1,11 @@
+title: Parable of the Prodigal Son (Part 1: Younger Son)
+type: parable
+matthew:
+mark:
+luke: 15:11-24
+john:
+talk: https://www.youtube.com/watch?v=bnrhBiOXAW0&t=52s
+talk title: Parable of the Lost Sons (Part 1 - The Prodigal Son)
+notes: coming soon
+old notes file: Notes - The Prodigal - the younger son.pdf
+link:

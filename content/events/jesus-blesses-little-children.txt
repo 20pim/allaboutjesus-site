@@ -1,0 +1,9 @@
+title: Jesus blesses little children
+type: event
+matthew: 19:13-15
+mark: 10:13-16
+luke: 18:15-17
+john:
+talk:
+notes:
+link:

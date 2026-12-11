@@ -1,0 +1,9 @@
+title: The lamp of the body
+type: event
+matthew:
+mark:
+luke: 11:33-36
+john:
+talk:
+notes:
+link:

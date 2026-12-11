@@ -1,0 +1,9 @@
+title: Division among the people
+type: event
+matthew:
+mark:
+luke:
+john: 7:40-44
+talk:
+notes:
+link:

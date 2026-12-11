@@ -1,0 +1,9 @@
+title: The burial of Jesus
+type: event
+matthew: 27:57-61
+mark: 15:42-47
+luke: 23:50-56
+john: 19:38
+talk:
+notes:
+link:

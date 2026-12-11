@@ -1,0 +1,9 @@
+title: Parable of the Mustard Seed
+type: parable
+matthew: 13:31-32
+mark: 4:30-32
+luke: 13:18-19
+john:
+talk:
+notes:
+link:

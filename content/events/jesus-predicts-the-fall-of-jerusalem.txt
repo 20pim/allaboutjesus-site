@@ -1,0 +1,9 @@
+title: Jesus predicts the fall of Jerusalem
+type: event
+matthew: 24:15-28
+mark: 13:14-23
+luke: 21:20-24
+john:
+talk:
+notes:
+link:

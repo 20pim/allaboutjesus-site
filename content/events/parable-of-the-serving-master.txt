@@ -1,0 +1,11 @@
+title: Parable of the serving master
+type: parable
+matthew:
+mark:
+luke: 12:35-38
+john:
+talk: https://www.youtube.com/watch?v=0Pc8T-IP48s
+talk title: Parable of the Serving Master  ( A lesson for times of waiting)
+notes: coming soon
+old notes file: 76 Notes - Parable of the Serving Master.pdf
+link:

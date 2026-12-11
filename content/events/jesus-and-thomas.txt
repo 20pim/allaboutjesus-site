@@ -1,0 +1,11 @@
+title: Jesus and Thomas
+type: event
+matthew:
+mark: 16:14
+luke:
+john: 20:25-29
+talk: https://www.youtube.com/watch?v=CH5o3tysQIY
+talk title: Jesus said - Happy are those who believe without seeing
+notes: coming soon
+old notes file: Notes - Jesus and Thomas.pdf
+link:

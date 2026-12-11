@@ -1,0 +1,11 @@
+title: Family tree of Jesus
+type: event
+matthew: 1:1-17
+mark:
+luke: 3:23-38
+john:
+talk: https://www.youtube.com/watch?v=k0Zg4AJ2EXM&feature=youtu.be
+talk title: The Family of Jesus - and its sexual history
+notes: coming soon
+old notes file: Notes - The Family Tree of Jesus.pdf
+link:

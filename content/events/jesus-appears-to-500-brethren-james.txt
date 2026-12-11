@@ -1,0 +1,9 @@
+title: Jesus appears to 500 brethren & James
+type: event
+matthew: 1st Cor 15:6-7
+mark:
+luke:
+john:
+talk:
+notes:
+link:

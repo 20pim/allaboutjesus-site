@@ -1,0 +1,11 @@
+title: Parable of the tenants in the vinyard
+type: parable
+matthew: 21:33-46
+mark: 12:1-12
+luke: 20:9-18
+john:
+talk: https://www.youtube.com/watch?v=s3l6WxGJt9s
+talk title: Parable of the vineyard
+notes: coming soon
+old notes file: Notes - Parable of the tenants in the Vineyard.pdf
+link:

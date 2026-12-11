@@ -1,0 +1,11 @@
+title: Parable of the Gold Coins
+type: parable
+matthew:
+mark:
+luke: 19:11-27
+john:
+talk: https://www.youtube.com/watch?v=dsIr6h281XE&feature=youtu.be
+talk title: Parable of the Gold Coins
+notes: coming soon
+old notes file: 24 Notes - The Parable of the Gold Coins.pdf
+link:

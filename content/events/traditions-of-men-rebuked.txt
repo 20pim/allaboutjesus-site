@@ -1,0 +1,9 @@
+title: Traditions of men rebuked
+type: event
+matthew: 15:1-11
+mark: 7:1-16
+luke:
+john:
+talk:
+notes:
+link:

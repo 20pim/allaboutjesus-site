@@ -1,0 +1,9 @@
+title: Instructions on church discipline
+type: event
+matthew: 18:15-20
+mark:
+luke:
+john:
+talk:
+notes:
+link:

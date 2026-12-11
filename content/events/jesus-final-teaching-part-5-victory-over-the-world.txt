@@ -1,0 +1,9 @@
+title: Jesus final teaching Part 5 Victory over the World
+type: event
+matthew:
+mark:
+luke:
+john: 16:25-33
+talk:
+notes:
+link:
