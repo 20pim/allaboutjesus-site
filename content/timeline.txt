@@ -1,8 +1,11 @@
 # The timeline, in order. One line per event.
 # Each name below is a file in the content/events folder (without the .txt ending).
-# A line with just --- repeats the column headings, as the old site did.
+# A line with just --- repeats the column headings on the classic (old) site.
+# A line starting with ## starts a new chapter on the new site, for example:
+#   ## Birth and early years
 # To add an event: create its file, then put its name on the right line here.
 
+## Birth and early years
 christ-has-always-existed
 family-tree-of-jesus
 angel-gabriel-announces-johns-birth
@@ -17,11 +20,15 @@ wise-men-visit-escape-to-egypt
 herods-wrath-on-bethehems-children
 josephs-family-settles-in-nazareth
 childhood-of-jesus
+
+## Preparing the way
 ministry-of-john-the-baptist
 john-baptizes-jesus
 temptation-of-jesus
 johns-testimony-about-christ
 the-1st-disciples
+
+## The first year of ministry
 jesus-turns-water-into-wine
 nicodemus-meets-jesus-at-night
 disciples-baptize-many-in-judea
@@ -30,6 +37,8 @@ herod-imprisons-john-the-baptist
 samaritan-woman-at-jacobs-well
 disciples-question-jesus
 samaritans-come-to-jesus
+
+## Galilee: teaching and healing
 jesus-preaches-in-nazareth
 jesus-heals-an-officials-son
 jesus-settles-in-capernaum
@@ -57,6 +66,8 @@ be-salt-and-light
 the-parable-of-the-tree-and-its-fruit
 the-parable-of-the-two-builders
 ---
+
+## Galilee: parables and miracles
 jesus-heals-a-centurions-servant
 widow-of-nains-son-is-raised
 john-the-baptist-sends-2-disciples-to-question-jesus-he-comm
@@ -113,6 +124,8 @@ whoever-is-not-against-us-is-for-us
 warnings-about-stumbling-blocks
 instructions-on-church-discipline
 the-parable-of-the-unforgiving-servant
+
+## Towards Jerusalem
 brothers-advise-jesus-to-go-to-judea
 a-samaritan-village-rejects-jesus
 would-be-followers
@@ -157,6 +170,8 @@ fate-of-galileans-reported-to-jesus
 parable-of-the-barren-fig-tree
 woman-healed-on-the-sabbath
 jews-confront-christ-about-being-the-messiah
+
+## On the road to Jerusalem
 jesus-goes-to-the-jordan
 jesus-travels-toward-jerusalem
 teaching-on-the-narrow-door
@@ -192,6 +207,8 @@ first-must-be-last
 2-blind-men-healed-near-jericho
 jesus-and-zacchaeus
 parable-of-the-gold-coins
+
+## The final week begins
 mary-anoints-jesus-at-bethany
 marys-deed-recounted
 chief-priests-conspire-to-kill-lazarus
@@ -227,6 +244,8 @@ people-come-early-to-hear-jesus-teach
 greeks-seek-jesus
 final-public-appeals-to-unbelievers
 ---
+
+## The Last Supper and final teaching
 plot-to-kill-jesus
 judas-bargains-to-betray-jesus
 peter-john-sent-to-prepare-for-passover
@@ -251,6 +270,8 @@ jesus-final-teaching-part-3-the-work-of-the-holy-spirit
 jesus-final-teaching-part-4-sadness-gladness
 jesus-final-teaching-part-5-victory-over-the-world
 jesus-prays-for-his-disciples
+
+## Arrest, trial and crucifixion
 jesus-in-the-garden-of-gethsemane
 jesus-is-betrayed-and-arrested
 jesus-is-questioned-and-peters-denials
@@ -267,6 +288,8 @@ jesus-is-crucified
 the-death-of-jesus
 the-burial-of-jesus
 roman-soldiers-guard-the-tomb
+
+## Resurrection and ascension
 the-resurrection-of-jesus
 jesus-appears-to-women-who-report-to-the-disciples
 guards-report-to-the-priests

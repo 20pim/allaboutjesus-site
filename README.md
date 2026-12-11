@@ -7,8 +7,21 @@ passages from all four gospels. Many events have a talk on the
 [All About Jesus YouTube channel](https://www.youtube.com/@allaboutjesus4433), and most talks
 also have sermon notes to download. A few have an extra "Links" video, such as a 3-minute talk.
 
-This version is a faithful copy of the old website as it last looked (September 2024), rebuilt
-so it is simple to look after. Improvements can come later.
+The website has a fresh, modern design that keeps the look of the original: the same header
+picture, the cream, black and brown colours, the green Listen buttons and the timeline colours.
+It works on phones and tablets, and the timeline can be searched and filtered.
+
+### The classic (old) website is still here
+
+A faithful copy of the old website, as it last looked in 2024, lives in the `classic/` folder,
+so it is easy to compare the two. It reads the same talk files, so new talks appear on both.
+It is hidden on purpose. To get there:
+
+- click the year **2013** at the very bottom of any page, or
+- type the word **classic** on the keyboard on any page, or
+- go straight to `classic/index.html`.
+
+A "Back to the new website" button on the classic pages brings you back.
 
 ## You do not need to know any code
 
@@ -28,15 +41,16 @@ change the files and show you the result before anything goes live. Some example
 | What you see | Where it lives |
 |---|---|
 | Welcome page | `index.html` |
-| The four "My Pick From Recent Talks" buttons | `content/home-picks.txt` |
+| The four "My pick from recent talks" cards | `content/home-picks.txt` (a link and a title for each) |
 | Timeline & Talks page | `timeline.html` (the words at the top) |
-| Each line of the timeline | one small file in `content/events/` |
-| The order of the timeline | `content/timeline.txt` |
+| Each event on the timeline | one small file in `content/events/` |
+| The order of the timeline, and its chapters | `content/timeline.txt` |
 | Sermon notes (PDFs) | the `notes/` folder (see `notes/README.md`) |
 | About Me page | `about.html` |
 | Contact Me page | `contact.html` |
-| Links to Jesus page | `links.html` (empty, as it was on the old site) |
-| Pictures and colours | the `assets/` folder |
+| Links to Jesus page | `links.html` |
+| Pictures, colours and fonts | the `assets/` folder (colours are listed at the top of `assets/css/site.css`) |
+| The old website, kept for comparison | the `classic/` folder |
 
 ### One file per timeline event
 
@@ -59,21 +73,25 @@ link:
 
 What each line means:
 
-- **title**: the words shown in the first column.
-- **type**: sets the colour of the line, as in the key on the timeline page:
+- **title**: the name of the event.
+- **type**: sets the colour of the event's dot and label, as in the key on the timeline page:
   `event` (no colour), `parable` (peach), `healing` (green), `miracle` (blue) or `saying` (yellow).
 - **matthew, mark, luke, john**: the Bible passages. Each one becomes a link to the NIV text
   on Bible Gateway. Several passages can be separated by spaces (`13:1-9 13:18-23`), and another
   book can be named in front (`Acts 1:16-20`, `1st Cor 15:5`).
 - **talk**: the YouTube link for the green **Listen** button. Leave empty for no button.
 - **talk title**: the video's title on YouTube, shown when you hover over the button.
-- **notes**: the PDF for the green **Read** button, for example `notes/water-into-wine.pdf`.
-  `coming soon` shows a faded button until the notes are added. Leave empty for no button.
+- **notes**: the PDF for the **Read** button, for example `notes/water-into-wine.pdf`.
+  `coming soon` shows a faded "Notes soon" label until the notes are added. Leave empty for none.
 - **old notes file**: the notes' file name on the old website, to help match them up.
-- **link**: an optional extra link for the green **Links** button (and **link title**).
+- **link**: an optional extra link for the **Link** button (and **link title**).
 
-A line in `content/timeline.txt` that is just `---` repeats the column headings, as the old
-site did.
+### Chapters
+
+In `content/timeline.txt`, a line starting with `##` starts a new chapter, for example
+`## Birth and early years`. The chapters appear as headings on the timeline and in the list
+of chapters beside it. Rename, add or move them freely. (A line that is just `---` only
+matters to the classic site, where it repeats the column headings.)
 
 ## Things that are placeholders for now
 
