@@ -1,6 +1,11 @@
-# "My Pick From Recent Talks" on the Welcome page.
-# Put one YouTube link after each label. Each one gets a green Listen button.
+# "My pick from recent talks" on the Welcome page.
+# Put one YouTube link after each label. The "title" lines are the words
+# shown on the new website's cards (the classic site only uses the links).
 life event: https://www.youtube.com/watch?v=PUykgUyCfpw&t=228s
+life event title: Jesus is risen: joy comes in the morning
 miracle: https://www.youtube.com/watch?v=IjGMWuDDUa0&feature=youtu.be
+miracle title: Jesus heals a man born blind
 parable: https://www.youtube.com/watch?v=adz0C7O1Q2s&t=1s
+parable title: The parable of the Good Samaritan
 latest talk: https://www.youtube.com/watch?v=IYNr5mFNA2k&feature=youtu.be
+latest talk title: Happy are the poor in spirit: living the Beatitudes
