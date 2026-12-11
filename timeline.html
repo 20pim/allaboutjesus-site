@@ -2,115 +2,161 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Timeline &amp; Talks – allaboutjesus.info</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Timeline &amp; Talks — allaboutjesus.info</title>
   <meta name="description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
-  <meta name="theme-color" content="#0a0a0a">
-  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#07070a">
+  <meta property="og:title" content="Timeline &amp; Talks — allaboutjesus.info">
+  <meta property="og:description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
+  <meta property="og:image" content="assets/images/template/header.jpg">
+  <link rel="icon" href="assets/images/brand/icon.png">
+  <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<!-- The header, menu and footer are the same on every page.
+<!-- The header and footer are the same on every page.
      If you change one of them, change it on every page. -->
 <a class="skip-link" href="#main">Skip to the content</a>
-<header>
-  <div class="masthead">
-    <a href="index.html"><img src="assets/images/template/header.jpg" alt="allaboutjesus.info, home page" width="960" height="230"></a>
-  </div>
-  <nav class="site-nav" aria-label="Main menu">
-    <div class="container nav-inner">
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu
-      </button>
-      <ul class="nav-list" id="nav-list">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info — home" width="474" height="98"></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main menu">
+      <ul class="nav-list">
         <li><a href="index.html">Welcome</a></li>
         <li><a href="timeline.html" aria-current="page">Timeline &amp; Talks</a></li>
         <li><a href="about.html">About Me</a></li>
         <li><a href="contact.html">Contact Me</a></li>
         <li><a href="links.html">Links to Jesus</a></li>
       </ul>
-      <a class="nav-youtube" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg><span>YouTube channel</span></a>
-    </div>
-  </nav>
+      <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>YouTube channel</a>
+    </nav>
+    <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>Watch on YouTube</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><b class="visually-hidden">Menu</b></button>
+  </div>
 </header>
 
 <main id="main">
-<div class="container page-head">
-  <span class="eyebrow">Timeline &amp; Talks</span>
-  <h1>Welcome to the timeline</h1>
-  <p class="lead">Explore the life of Jesus in chronological order. Each event has up to four scripture passages linked to it: click one to read it straight away.</p>
-  <p>Where you see a green <strong>Listen</strong> button, it takes you to my YouTube talk on that event. <strong>Read</strong> opens the notes I made for the talk, which you may use freely. <strong>Link</strong> takes you to something else I think you might find useful.</p>
+<section class="page-hero dark" aria-labelledby="page-title">
+  <div class="light-art" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">Timeline &amp; Talks</span>
+    <h1 id="page-title">The life of Jesus, <em>in order.</em></h1>
+    <p>Explore the life of Jesus in chronological order. Each event has up to four scripture passages linked to it: click one to read it straight away. A green <strong>Listen</strong> button plays my talk on that event, <strong>Read</strong> opens the notes I made for the talk, which you may use freely, and <strong>Link</strong> takes you to something else I think you might find useful.</p>
+  </div>
+</section>
+
+<div class="tl-tools" role="search" aria-label="Find an event">
+  <div class="wrap">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <label class="visually-hidden" for="tl-search">Search the timeline</label>
+      <input id="tl-search" type="search" placeholder="Search, e.g. Lazarus, sower, John 3" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <div class="filters" role="group" aria-label="Show only">
+      <button class="chip" type="button" data-type="" aria-pressed="true">Everything</button>
+      <button class="chip" type="button" data-type="parable" aria-pressed="false"><i class="dot dot-parable"></i>Parables</button>
+      <button class="chip" type="button" data-type="healing" aria-pressed="false"><i class="dot dot-healing"></i>Healings</button>
+      <button class="chip" type="button" data-type="miracle" aria-pressed="false"><i class="dot dot-miracle"></i>Miracles</button>
+      <button class="chip" type="button" data-type="saying" aria-pressed="false"><i class="dot dot-saying"></i>Sayings</button>
+    </div>
+    <label class="switch"><input type="checkbox" id="tl-talks" role="switch"> With a talk</label>
+    <p class="tl-count" id="tl-count" aria-live="polite"></p>
+  </div>
 </div>
 
-<div class="container">
-  <div class="tools" role="search" aria-label="Find an event">
-    <div class="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <label class="visually-hidden" for="tl-search">Search the timeline</label>
-      <input id="tl-search" type="search" placeholder="Search events, e.g. Lazarus, sower, Bethlehem" autocomplete="off">
-    </div>
-    <div class="filters" id="tl-filters" aria-label="Show only">
-      <button class="chip" type="button" data-type="" aria-pressed="true">All events</button>
-      <button class="chip" type="button" data-type="parable" aria-pressed="false"><span class="swatch swatch-parable" aria-hidden="true"></span>Parables</button>
-      <button class="chip" type="button" data-type="healing" aria-pressed="false"><span class="swatch swatch-healing" aria-hidden="true"></span>Healing miracles</button>
-      <button class="chip" type="button" data-type="miracle" aria-pressed="false"><span class="swatch swatch-miracle" aria-hidden="true"></span>Other miracles</button>
-      <button class="chip" type="button" data-type="saying" aria-pressed="false"><span class="swatch swatch-saying" aria-hidden="true"></span>Sayings</button>
-      <label class="toggle"><input type="checkbox" id="tl-talks"> Only events with a talk</label>
-    </div>
-    <p class="result-count" id="tl-count" aria-live="polite"></p>
-  </div>
-
-  <!-- The timeline below is built from the files in content/events,
-       in the order (and chapters) given by content/timeline.txt -->
-  <div class="tl-layout">
-    <nav class="chapters" aria-label="Chapters">
-      <h2>Chapters</h2>
-      <ol id="tl-chapters"></ol>
-    </nav>
+<!-- The timeline is built from the files in content/events, in the order
+     (and chapters) given by content/timeline.txt -->
+<div class="wrap tl-layout">
+  <nav class="rail" aria-label="Chapters">
+    <h2>Chapters</h2>
+    <ol id="tl-chapters"></ol>
+  </nav>
+  <div>
     <div id="timeline">
-      <p class="empty-state">Loading the timeline&hellip;</p>
+      <p class="empty-state">Gathering the timeline&hellip;</p>
       <noscript><p class="empty-state">Please turn on JavaScript to see the timeline.</p></noscript>
     </div>
+    <section class="notes-box" id="notes-list" hidden aria-labelledby="notes-title">
+      <h2 id="notes-title" style="font-size:1.6rem">Sermon notes to download</h2>
+      <ul></ul>
+    </section>
   </div>
-
-  <section class="notes-download card" id="notes-list" hidden aria-labelledby="notes-heading">
-    <h2 id="notes-heading">Sermon notes to download</h2>
-    <ul></ul>
-  </section>
 </div>
+
+<!-- The talk player opens here when a Listen button is pressed -->
+<dialog class="player" id="player" aria-labelledby="player-title">
+  <button class="close" type="button" data-close aria-label="Close the talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="video playing" id="player-video"></div>
+  <div class="player-body">
+    <div>
+      <h2 id="player-title"></h2>
+      <p id="player-meta"></p>
+    </div>
+    <a class="btn btn-ghost" id="player-yt" href="#" target="_blank" rel="noopener">Open on YouTube</a>
+  </div>
+</dialog>
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <p class="footer-brand">allaboutjesus.info</p>
-      <p>Talks, notes and a timeline of the life, teaching and miracles of Jesus, by Kevin Elliott.</p>
-    </div>
-    <nav aria-label="Footer menu">
-      <h2>Explore</h2>
-      <ul>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info" width="474" height="98" loading="lazy">
+        <p>A journey through the life, teaching and miracles of Jesus, with talks, notes and a timeline from all four gospels. By Kevin Elliott.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2>Explore</h2>
+        <ul>
           <li><a href="index.html">Welcome</a></li>
           <li><a href="timeline.html">Timeline &amp; Talks</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="contact.html">Contact Me</a></li>
           <li><a href="links.html">Links to Jesus</a></li>
-      </ul>
-    </nav>
-    <div>
-      <h2>Watch</h2>
-      <ul>
-        <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
-      </ul>
+        </ul>
+      </nav>
+      <div>
+        <h2>Watch &amp; read</h2>
+        <ul>
+          <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
+          <li><a href="timeline.html">Every talk, in order</a></li>
+          <li><a href="https://www.biblegateway.com/versions/New-International-Version-NIV-Bible/" target="_blank" rel="noopener">The Bible (NIV)</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-  <div class="footer-base">
-    <div class="container">
-      <!-- The year below is a secret door to the old (classic) website. -->
-      Copyright &copy; <a class="since" href="classic/index.html" title="Step back in time" data-portal>2013</a>&ndash;present Kevin Elliott. All rights reserved.
+    <div class="footer-base">
+      <span>&copy; Kevin Elliott. All rights reserved.</span>
+      <!-- "Since 2013" is a secret door to the earlier versions of the website (the time machine). -->
+      <span>Sharing the good news since <button class="since" type="button" data-time-machine title="Step back in time">2013</button></span>
     </div>
   </div>
 </footer>
+
+<!-- The time machine: a hidden way to visit the earlier versions of the website. -->
+<dialog class="machine" id="time-machine" aria-labelledby="tm-title">
+  <div class="glow" aria-hidden="true"></div>
+  <button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="machine-inner">
+    <span class="eyebrow">You found the time machine</span>
+    <h2 id="tm-title">Step back <em>in time</em></h2>
+    <p>Compare this website with the ones that came before it. Each one keeps working with the same talks, and has a button to bring you back.</p>
+    <ul class="eras">
+      <li><a class="era" href="classic/index.html" data-travel="2013">
+        <span class="shot"><img src="assets/images/brand/era-2013.jpg" alt="" loading="lazy"></span>
+        <span class="year">2013</span><b>The original</b><span class="d">The first allaboutjesus.info, as it looked until 2024.</span></a></li>
+      <li><a class="era" href="first-redesign/index.html" data-travel="the first redesign">
+        <span class="shot"><img src="assets/images/brand/era-first-redesign.jpg" alt="" loading="lazy"></span>
+        <span class="year">2026</span><b>The first redesign</b><span class="d">The first modern version, made in December 2026.</span></a></li>
+      <li><a class="era here" href="index.html" aria-current="page" data-close>
+        <span class="shot"><img src="assets/images/brand/era-today.jpg" alt="" loading="lazy"></span>
+        <span class="year">Today</span><b>This website</b><span class="d">The current design.</span></a></li>
+    </ul>
+  </div>
+</dialog>
+
 <script src="assets/js/site.js"></script>
 </body>
 </html>

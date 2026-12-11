@@ -2,118 +2,145 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About Me – allaboutjesus.info</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About Me — allaboutjesus.info</title>
   <meta name="description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
-  <meta name="theme-color" content="#0a0a0a">
-  <link rel="preload" href="assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#07070a">
+  <meta property="og:title" content="About Me — allaboutjesus.info">
+  <meta property="og:description" content="Talks, sermon notes and a timeline of the life of Jesus from all four gospels, by Kevin Elliott.">
+  <meta property="og:image" content="assets/images/template/header.jpg">
+  <link rel="icon" href="assets/images/brand/icon.png">
+  <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<!-- The header, menu and footer are the same on every page.
+<!-- The header and footer are the same on every page.
      If you change one of them, change it on every page. -->
 <a class="skip-link" href="#main">Skip to the content</a>
-<header>
-  <div class="masthead">
-    <a href="index.html"><img src="assets/images/template/header.jpg" alt="allaboutjesus.info, home page" width="960" height="230"></a>
-  </div>
-  <nav class="site-nav" aria-label="Main menu">
-    <div class="container nav-inner">
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu
-      </button>
-      <ul class="nav-list" id="nav-list">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info — home" width="474" height="98"></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main menu">
+      <ul class="nav-list">
         <li><a href="index.html">Welcome</a></li>
         <li><a href="timeline.html">Timeline &amp; Talks</a></li>
         <li><a href="about.html" aria-current="page">About Me</a></li>
         <li><a href="contact.html">Contact Me</a></li>
         <li><a href="links.html">Links to Jesus</a></li>
       </ul>
-      <a class="nav-youtube" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg><span>YouTube channel</span></a>
-    </div>
-  </nav>
+      <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>YouTube channel</a>
+    </nav>
+    <a class="header-cta" href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#e33" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z" /><path d="M9.7 15.1V8.9l5.8 3.1z" fill="#fff"/></svg>Watch on YouTube</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><b class="visually-hidden">Menu</b></button>
+  </div>
 </header>
 
 <main id="main">
-<div class="container page-head">
-  <div class="profile">
-    <div class="profile-photo">
-      <img src="assets/images/about/K1.jpg" alt="Kevin Elliott" width="342" height="257">
-    </div>
+<section class="page-hero dark" aria-labelledby="page-title">
+  <div class="light-art" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">About me</span>
+    <h1 id="page-title">Kevin <em>Elliott</em></h1>
+    <p>Chartered engineer, lay preacher and writer, who has been teaching Jesus to children, teenagers and adults for 30 years.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap about-grid">
+    <figure class="about-photo reveal">
+      <img src="assets/images/about/K1.jpg" alt="Kevin Elliott, writing by the sea" width="342" height="257">
+      <figcaption>Kevin Elliott</figcaption>
+    </figure>
     <div>
-      <span class="eyebrow">About me</span>
-      <h1>Kevin Elliott</h1>
-      <p class="lead">Chartered engineer, lay preacher and writer, teaching about Jesus for 30 years.</p>
-      <div class="facts">
-        <section class="card">
-          <h2>Personal</h2>
-          <ul>
-            <li>Married with 3 children.</li>
-            <li>Chartered Engineer working in the Power Industry.</li>
-          </ul>
-        </section>
-        <section class="card">
-          <h2>Ministry</h2>
-          <ul>
-            <li>Lay Preachers and Lay Pastors diplomas from the Baptist Union.</li>
-            <li>Short term missionary experience in North Africa.</li>
-            <li>Has been teaching Jesus to children, teenagers and adults for 30 years.</li>
-          </ul>
-        </section>
-        <section class="card">
-          <h2>Written</h2>
-          <ul>
-            <li>Numerous published features, book reviews and music reviews for several Christian magazines.</li>
-            <li>Major contributor to the published book &lsquo;Youthwork Ideas&rsquo;.</li>
-            <li>First novel &lsquo;Driven to It&rsquo; (a crime thriller) written but not yet published.</li>
-          </ul>
-        </section>
-        <section class="card">
-          <h2>New challenge</h2>
-          <ul>
-            <li>To provide a web resource for anyone wanting to know more about Jesus.</li>
-            <li>To give one hundred informative talks on the life, miracles and parables of Jesus.</li>
-          </ul>
-        </section>
+      <p class="about-lead reveal">My new challenge: to provide a web resource for anyone wanting to know more about Jesus, and to give one hundred informative talks on his life, miracles and parables.</p>
+      <dl class="ledger">
+        <div class="reveal"><dt>Personal</dt><dd><ul>
+          <li>Married with 3 children.</li>
+          <li>Chartered Engineer working in the Power Industry.</li>
+        </ul></dd></div>
+        <div class="reveal"><dt>Ministry</dt><dd><ul>
+          <li>Lay Preachers and Lay Pastors diplomas from the Baptist Union.</li>
+          <li>Short term missionary experience in North Africa.</li>
+          <li>Has been teaching Jesus to children, teenagers and adults for 30 years.</li>
+        </ul></dd></div>
+        <div class="reveal"><dt>Written</dt><dd><ul>
+          <li>Numerous published features, book reviews and music reviews for several Christian magazines.</li>
+          <li>Major contributor to the published book &lsquo;Youthwork Ideas&rsquo;.</li>
+          <li>First novel &lsquo;Driven to It&rsquo; (a crime thriller) written but not yet published.</li>
+        </ul></dd></div>
+        <div class="reveal"><dt>New challenge</dt><dd><ul>
+          <li>To provide a web resource for anyone wanting to know more about Jesus.</li>
+          <li>To give one hundred informative talks on the life, miracles and parables of Jesus.</li>
+        </ul></dd></div>
+      </dl>
+      <div class="reveal" style="margin-top:44px">
+        <p style="font-size:1.15rem">To invite Kevin to talk at your gathering, please get in touch with the details.</p>
+        <a class="btn btn-dark" href="contact.html">Invite Kevin to speak <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <p>To invite Kevin to talk at your gathering, please get in touch with the details.</p>
-      <a class="btn btn-primary" href="contact.html">Invite Kevin to speak</a>
     </div>
   </div>
-</div>
+</section>
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <p class="footer-brand">allaboutjesus.info</p>
-      <p>Talks, notes and a timeline of the life, teaching and miracles of Jesus, by Kevin Elliott.</p>
-    </div>
-    <nav aria-label="Footer menu">
-      <h2>Explore</h2>
-      <ul>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/images/brand/wordmark-cream.png" alt="allaboutjesus.info" width="474" height="98" loading="lazy">
+        <p>A journey through the life, teaching and miracles of Jesus, with talks, notes and a timeline from all four gospels. By Kevin Elliott.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2>Explore</h2>
+        <ul>
           <li><a href="index.html">Welcome</a></li>
           <li><a href="timeline.html">Timeline &amp; Talks</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="contact.html">Contact Me</a></li>
           <li><a href="links.html">Links to Jesus</a></li>
-      </ul>
-    </nav>
-    <div>
-      <h2>Watch</h2>
-      <ul>
-        <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
-      </ul>
+        </ul>
+      </nav>
+      <div>
+        <h2>Watch &amp; read</h2>
+        <ul>
+          <li><a href="https://www.youtube.com/@allaboutjesus4433" target="_blank" rel="noopener">All About Jesus on YouTube</a></li>
+          <li><a href="timeline.html">Every talk, in order</a></li>
+          <li><a href="https://www.biblegateway.com/versions/New-International-Version-NIV-Bible/" target="_blank" rel="noopener">The Bible (NIV)</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-  <div class="footer-base">
-    <div class="container">
-      <!-- The year below is a secret door to the old (classic) website. -->
-      Copyright &copy; <a class="since" href="classic/index.html" title="Step back in time" data-portal>2013</a>&ndash;present Kevin Elliott. All rights reserved.
+    <div class="footer-base">
+      <span>&copy; Kevin Elliott. All rights reserved.</span>
+      <!-- "Since 2013" is a secret door to the earlier versions of the website (the time machine). -->
+      <span>Sharing the good news since <button class="since" type="button" data-time-machine title="Step back in time">2013</button></span>
     </div>
   </div>
 </footer>
+
+<!-- The time machine: a hidden way to visit the earlier versions of the website. -->
+<dialog class="machine" id="time-machine" aria-labelledby="tm-title">
+  <div class="glow" aria-hidden="true"></div>
+  <button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="machine-inner">
+    <span class="eyebrow">You found the time machine</span>
+    <h2 id="tm-title">Step back <em>in time</em></h2>
+    <p>Compare this website with the ones that came before it. Each one keeps working with the same talks, and has a button to bring you back.</p>
+    <ul class="eras">
+      <li><a class="era" href="classic/index.html" data-travel="2013">
+        <span class="shot"><img src="assets/images/brand/era-2013.jpg" alt="" loading="lazy"></span>
+        <span class="year">2013</span><b>The original</b><span class="d">The first allaboutjesus.info, as it looked until 2024.</span></a></li>
+      <li><a class="era" href="first-redesign/index.html" data-travel="the first redesign">
+        <span class="shot"><img src="assets/images/brand/era-first-redesign.jpg" alt="" loading="lazy"></span>
+        <span class="year">2026</span><b>The first redesign</b><span class="d">The first modern version, made in December 2026.</span></a></li>
+      <li><a class="era here" href="index.html" aria-current="page" data-close>
+        <span class="shot"><img src="assets/images/brand/era-today.jpg" alt="" loading="lazy"></span>
+        <span class="year">Today</span><b>This website</b><span class="d">The current design.</span></a></li>
+    </ul>
+  </div>
+</dialog>
+
 <script src="assets/js/site.js"></script>
 </body>
 </html>
